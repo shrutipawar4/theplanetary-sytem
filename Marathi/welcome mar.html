@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="mar">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />  
+    <meta http-equiv="content-language" content="en-MR" />
+
+    <title>वेलकम पेज</title>
+    <link rel="stylesheet" href="./loginstyle.css" />
+    <link
+    href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+    rel="stylesheet"
+    />
+    <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.5.0/mdb.min.css"
+    rel="stylesheet"
+    />
+    <script
+    type="text/javascript"
+    src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/3.5.0/mdb.min.js"
+    ></script>
+</head>
+<body>
+    <center><div style="margin:100px">
+        <span id="user" class="message">हॅलो,< email-id ></Email-id></span>
+        <div class="success"><span> द प्लॅनेटरी सिस्टम प्रश्नमंजुषामध्ये आपले स्वागत आहे, तुम्ही यशस्वीरित्या लॉग इन केले आहे!!!</span></div><br/>
+        <button class="btn btn-danger" onclick="logout()">लाॅग आऊट</button>
+    </div></center>
+    <center><p>तुम्हाला ५ सेकंदात क्विझ पेजवर पुनर्निर्देशित केले जाईल.</p></center>
+    <script src="https://www.gstatic.com/firebasejs/8.6.7/firebase-app.js"></script>
+
+        <script src="https://www.gstatic.com/firebasejs/8.6.7/firebase-analytics.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.7/firebase-auth.js"></script>
+
+    <script src="firebase.js"></script>
+    <script src="welcomescript mar.js"></script>
+<script type = "text/javascript">
+ <!--
+  function Redirect() {
+   window.location = "quiz mar.html";
+  }
+  setTimeout('Redirect()', 5000);
+ //-->
+ </script>
+</body>
+</html>

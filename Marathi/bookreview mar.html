@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="mar">
+<head>
+ <title>पुस्तकाचा आढावा</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta http-equiv="content-type" content="text/html; charset=UTF-8" />  
+ <meta http-equiv="content-language" content="en-MR" />
+
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+ <link rel="stylesheet" href= "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+ <link rel="stylesheet" href="style.css">
+ <style>
+ body {
+  margin: 0;
+  background-color: #01010B;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+ .topnav {
+  overflow: hidden;
+  background-color: #E7F2FF; 
+  
+ }
+
+ .topnav a {
+  float: left;
+  display: block;
+  color: #000000;
+  text-align: center;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 18px;  
+ }
+
+ .topnav a:hover {
+  background-color: #e91e63;
+  color: white;
+ }
+
+ .topnav a.active {
+  background-color: #01010B;
+  color: white;
+ }
+
+  .topnav .icon {
+  display: none;
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+ }
+
+.top {
+ overflow: hidden;
+  background-color: #E7F2FF; 
+  padding: 12px 14px;
+}
+
+.top h1{
+ color: #01010B;
+ font-size: 36px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ position: absolute;
+ left: 100px;
+}
+
+
+.box {
+ width: 100%;
+ height: 250px;
+ border: 1px white solid;
+}
+
+.box h1{
+ color: #DFE1E1;
+ font-size: 28px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ position: absolute;
+}
+
+.box h4{
+ color: #DFE1E1;
+ font-size: 20px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ justify-content: left;
+  padding: 58px 18px;
+ position: absolute;
+
+}
+
+.box p{
+ position: relative;
+ color: #DFE1E1;
+ font-size: 20px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ justify-content: left;
+ padding: 100px 18px;
+ position: absolute;
+
+}
+
+.btn {
+ 
+ position: absolute;
+ padding: 200px 18px;
+ left: 200px;
+ 
+}
+.hire {
+ font-size: 14px;
+ background: #4070f4;
+ color: #000;
+ text-decoration: none;
+ border: none;
+ padding: 8px 15px;
+ border-radius: 6px;
+ transition: 0.5s;
+ 
+}
+.hire:hover {
+ background: #FFCCEB;
+}}
+
+.rating-box {
+  position: absolute;
+  border-radius: 25px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+.rating-box .stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  
+  right: 70px;
+  position: absolute;
+   padding: 20px 18px;
+
+
+}
+.stars i {
+  color: #e6e6e6;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.stars i.active {
+  color: #ff9c1a;
+}
+
+
+button { 
+  background-color: transparent; 
+  border: none; 
+  
+  right: 30px;
+  position: absolute;
+     padding: 20px 18px;
+
+} 
+
+.fa-heart { 
+ font-size: 25px; 
+
+} 
+
+.blank { 
+  color: #DFE1E1; 
+} 
+
+.red { 
+  color: red; 
+} 
+
+
+ 
+</style>
+</head>
+<body>
+<div class="top">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW-OP3pjPuFKnH-OegQDqAZd8AAL-RjvJUCUJ4QWIA-oyGLMKX2De97SF6dhAMYVZsjHLVzGXp1X6G5SV4LeYFTufkVk-GzKp5x51gT_23AJd-d29Z_JkUeobkvN7Wkkv-ufmzm5_HsdBOvkay6T11t1_fHdtDGwFmSTfrvlz6oliSCIoVXCulgCA28qc/s320/logo.png" alt="logo" align="left" width="80" height="80" >
+<h1>द प्लॅनेटरी सिस्टीम</h1>
+</div>
+<hr>
+<div class="topnav" id="myTopnav">
+ <a href="home mar.html">मुख्य पान</a>
+ <a href="about mar.html">सौर यंत्रणा विषयी</a>
+ <a href="planet mar.html">ग्रह</a>
+ <a href="gallery mar.html">गॅलरी </a>
+ <a href="blog mar.html">ब्लॉग </a>
+ <a href="login mar.html">प्रश्नमंजुषा </a>
+ <a href="bookreview mar.html" class="active">पुस्तकाचा आढावा</a>
+ <a href="contact mar.html">संपर्क</a>
+ <a href="feedback mar.html">अभिप्राय</a>
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+   <i class="fa fa-bars"></i>
+ </a>
+
+</div>
+<br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">1. द प्लॅनेट</h1>
+<h4 style="left: 200px;">बाय- ब्रायन कॉक्स, 2019</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEADZOI0n6g4puR1HhI7dNQy1bgDd-KtKvkKT2vQnOYIBQd1__Od0MctGYK4wkPwKrGO61lPu9xOcUHs6Uc8PGviDxag8deYiLUkonfTjpHZOijln5yz3mBP_l-a3OJdOORw-SLWJNfGpIVkLZhVkyfQRcMvnqXXfY4SVkEoyCupj-YSKQFRdunqlWW0k/s320/ThePlanets.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">आपल्या सूर्यमालेच्या इतिहासातील ग्रह हा एक विलक्षण प्रवास आहे. स्पेस टेलिस्कोप आणि इंटरप्लॅनेटरी प्रोब्सच्या ताज्या शोधांवर आधारित, अँड्र्यू कोहेन आणि प्रोफेसर ब्रायन कॉक्स दाखवतात की आपल्या स्वतःच्या जगाची कथा आपल्या खगोलीय शेजाऱ्यांच्या नशिबी कशी घट्टपणे बांधलेली आहे....</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="theplanet mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">2. अवर सोलर सिस्टम</h1>
+<h4 style="left: 200px;">बाय- लिसा राएकली, 2020</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwvmNFmfqYTAiWwyJ9wHicTifEA0By7wevSxcFW0A3jCJcplT_un0fT3yag4HJmz5z8HC109Qx-aJjTvsW3mZEv-YXJCUd3WkR87CuHwIrfrN612FleIP1pw637kSGuZvlRUGjP3v8e2UhvjIjR42TESDQ0RjmoZd1gDa1wQp9okOrcENYu0Thl4SRAMQ/s320/OurSolarSystem.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">विश्व विशाल आहे. 100 अब्जाहून अधिक आकाशगंगा आणि कोट्यवधी परिभ्रमण करणाऱ्या खगोलीय संस्थांसह, शिकण्यासारखे बरेच काही आहे. कॉसमॉसमधून रॉकेट करा आणि आपल्या रोमांचक आणि रहस्यमय सौरमालेबद्दल जाणून घेण्यासाठी सर्व काही शोधा!...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="oursolarsystem mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">3. सी इनसाईड द युनिव्हर्स </h1>
+<h4 style="left: 200px;">बाय- ॲलेक्स फ्रिथ, 2014</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHg9Q-pX4iNvilCQJle3ow0-B31Nm2sUz4t-vWzr_bQHTxpIVBoclHrHdN8OeevhEZR1h9oySKeluhXIssA_OyJuPD7NLSzW13xF9wUeJQE7ZWMns7TFrW0WLYgmBpY-pksvgInlaYgnVX7uipQaJ_G_SCPgXv0czfEKTtxlDe2d7GtWxE-kmEyV4e4SM/s320/SeeInsideTheUniverse.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">जेव्हा तुम्ही रात्रीच्या आकाशाकडे पाहता, तेव्हा तुम्हाला फक्त तारे दिसत नाहीत. अंतराळातील रिकाम्या काळेपणावर अवाढव्य अग्निमय ताऱ्यांपासून ते धुळीच्या लहान ठिपक्यांपर्यंत सर्व आकार आणि आकारांच्या वस्तूंनी ठिपके ठेवलेले आहेत....</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="seeinsidetheuniverse mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">4. रेड मार्स </h1>
+<h4 style="left: 200px;">बाय- किम स्टॅनली रॉबिन्सन, 1992</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoPdv7_FNTV4AI9x_dQMzJl3vkxHzj7YllbGQt764s0wH7DhSjly6GDxZ7su9PshWpIOFpIK1LlMwDCmFXQVoElOwtqZbP_V_1tfWudsF6aU7B8OOr_6HclLwnSJ1vSpx3wh8PulTpXO1nMhaeETAQhiz2L34XCkpDWAPaHqOZjo42OU2Y4VFimUZL5TM/s320/RedMars.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">वर्षानुवर्षे वाळूच्या वादळांनी उजाड भूभाग वाहून घेतला आहे. शतकानुशतके, मंगळाने मानवांना त्याच्या प्रतिकूल हवामानावर विजय मिळवण्यासाठी इशारा दिला आहे. आता, 2026 मध्ये, 100 वसाहतींचा एक गट ते नशिब पूर्ण करणार आहे. जॉन बून, माया टोईटावना, फ्रँक चाल्मर्स आणि अर्काडी बोगदानोव एका टेराफॉर्मिंग मिशनचे नेतृत्व करतात...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="redmars mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">5. द मिस्ट्रीज ऑफ द युनिव्हर्स </h1>
+<h4 style="left: 200px;">बाय- विल गेटर, 2020</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhH2HDLVsjfdZH5IuttFU9SyTIC4wKEcaFywpXXZ31-WNYP-nj_NH69i9V-ovjX6eHEV8YDRhCc09guhl68si3bqVJAKd0rWI8hPPW13Y1-YRFcUZZmhbMWtDKNVpb8pVmwImVlParf6kwLj-303UKzeg6020tRxER2t9K5PkhPwRpsN_J3YfW3QIkPgPQ/s320/TheMysteriesoftheUniverse.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">6-8 वयोगटातील जिज्ञासू मुलांसाठी या आश्चर्यकारक अंतराळ पुस्तकासह विश्वाच्या सर्वात दूरवरचा प्रवास करा आणि वाटेत 100 उल्लेखनीय वस्तूंना भेट द्या. तरुण मन जितके समजू शकत नाही तितकी जागा खूप मोठी आहे आणि शिकण्यासाठी नेहमीच बरेच काही असते...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="themysteriesoftheuniverse mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">6. ऑर्बीटिंग द सन </h1>
+<h4 style="left: 200px;">बाय - फ्रेड एल. विपल, 1981</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYMxGHkkc_LNvA0b8C7t5yH7udlzvFc3lCZY-9VK2rMNosP6oQD93cVMlujNuhV-au_z8iNeF2eWMY249BgdhEcxWDgDroAKKo1uPWVvp7QRtBcMFLp4FzSYK0gkuRRVednvsmvfZ0wkactbf3T7XsdIFhHBwXBkmOHyUzGj7VJKmU6Q9uOI2o_esQlrE/s1600/OrbitingTheSun.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">शनीच्या कड्यांमधील स्पोक्स आणि वेणी, बृहस्पतिच्या ग्रेट रेड स्पॉटभोवती एडींग प्रवाह, आयओ उपग्रहावर ज्वालामुखीचा उद्रेक. व्हॉयेजरच्या या प्रतिमा आहेत ज्यांनी मथळे बनवले आहेत आणि लोकांच्या कल्पनेवर कब्जा केला आहे...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="orbitingthesun mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">7. स्पेस! </h1>
+<h4 style="left: 200px;">बाय - माय ली श्ये, 2013</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeFTIREjKoIJr3FfWq319M5lUlGUd5qkqqFXgv8FAu3Ok70q-XxwBvZz-A5ufqJEdThrWwsAQYnRT2CUXDGpdeSYGk7mSx5oisqw7lKB2_gNW4SPwH8KK0Sr45H2HUTWsZjUF96xD7-H1OIAUZpwaTF-PMMDgMMs8fAsC9VNvmGld41tvVSjpfyoDArLQ/s320/SpaceOuterSpaceExplorationPictureBook.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">मुलांसाठी एक बाह्य-अंतराळातील चित्र पुस्तक! मुलांना बाह्य अवकाशाबद्दल नैसर्गिक कुतूहल असते. तारे कसे जन्मतात, धूमकेतू कोठून येतात आणि अंतराळवीर मूनवॉकसाठी कसे प्रशिक्षण देतात हे शोधण्यासाठी हे पुस्तक मुलांना अंतराळाच्या प्रवासात घेऊन जाते...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="space mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">8. सायन्स कॉमिक्स सोलर सिस्टीम  </h1>
+<h4 style="left: 200px;">बाय - रोजमेरी मॉस्को, 2018</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjv5W8ROz3EHpqCuKzt7rTGrAPwZ7NJ1lF7jM01y-6s2hQkxgfyPhaUTuMl14odmVA5YIsQEDk7kW9ROxxd8v-t9DUCq673JgozCX6qdcZ6pYYpOc79oB-jirx9LMyvPfE6jCogTpZrQzCihn4e04TfUfdYimMrkGW3YjjzQugmALcZ70XDPosSV5A5K4Y/s320/ScienceComicsSolarSystem.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">सायन्स कॉमिक्ससह, तुम्ही महासागराची खोली, अंतराळातील सर्वात दूरपर्यंत आणि त्यामधील सर्व काही एक्सप्लोर करू शकता! या सुंदर चित्रित ग्राफिक कादंबऱ्या त्यांच्या विषयांची अत्यंत मनोरंजक दृश्ये देतात...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="sciencecomicssolarsystem mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">9. स्पेस  </h1>
+<h4 style="left: 200px;">बाय - जो रहातिगण, थॉमस गिरार्त, 2016</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYaw1OlQje7YNcEm_09uOWV6BGvMrOlI45_J7iRbndeXE3biW3U-9KCUR6bsbsmCbU2W6KDEmm-8hnHncAYbFccBJM3V_pJkw6JAgOI0vodMv7KOCRZxQdWCpsDl0PD3W_61nSFO231zLEaohXQIn8kkwCtwR9ckB-ObRdLJTQpjuLAiKSEzw92u3AxrM/s320/Space.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">NASA फोटो आणि अंतराळातील तथ्यांनी भरलेल्या या स्टेप 3 सायन्स रीडरमध्ये आमच्या सौर यंत्रणेबद्दल जाणून घ्या! वाचनात पाऊल, सुरुवातीच्या वाचकांमध्ये सर्वात विश्वासार्ह नाव,...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="spaceplanetsmoonsstarsandmore mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">10. हाऊ टू रीड द सोलर सिस्टीम  </h1>
+<h4 style="left: 200px;">बाय - पॉल अबेल, ब्रियन मे, ख्रिस नॉर्थ, 2015</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYuMCPMHfK5u26i-XWOTvbbUDvU20Ij8CvNadefh7QaDumS5icSwPtdBNwMXFRx2oThyAV_DRYeeLZrVNz_3SwXqQjkiMfsAv1AB-5tenctoBMevDbXfP7TrCkNb80ZbLPKhSyvkRTQsRDHhLqpk3dj0IXhaAoGuQPuJxIDt8Wb39sLcY3uSdV-i9ls_4/w197-h320/HowtoReadtheSolarSystem.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">सूर्यमाला म्हणजे नेमके काय? आपण सर्व मूलभूत गोष्टी शाळेत शिकलो आहोत परंतु आपण रात्रीच्या आकाशात काय पाहत आहोत हे आपल्याला खरोखर समजते का? तज्ञ खगोलशास्त्रज्ञ ख्रिस नॉर्थ आणि पॉल एबेल, आमच्या सूर्यमालेचा एक आकर्षक मार्गदर्शित दौरा देतात आणि त्यातील अनेक आश्चर्ये स्पष्ट करतात...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="howtoreadthesolarsystem mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">11. द स्टोरी ऑफ अर्थ  </h1>
+<h4 style="left: 200px;">बाय - रॉबर्ट एम. हजेन, 2012</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPJ8Xs1p-1QX6xthkn05q8F7Jp9j21zjl4bP_4jaePs6GhYIccOBP1Yf5t_wjl-HvCLKdWHa8jVf83K1Sf-1og8sYtVkCUpPxrWzunsZasp2L18BI204xzryJkLMK-TqcJvB4BARIk-hVRmTTmYcc0L3X1zoDm5wuz0pGf3X1J138nIq_TBcjmfJTTI4w/s320/TheStoryofEarth.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">खगोलजीवशास्त्रज्ञाच्या कल्पनाशक्तीसह, इतिहासकाराचा दृष्टीकोन आणि आपल्या पायाखालची जमीन याबद्दल निसर्गशास्त्रज्ञाची आवड, हेझेन हे स्पष्ट करतात की अणु स्तरावरील बदल पृथ्वीच्या 4.567 अब्ज वर्षांच्या अस्तित्वात नाट्यमय बदलांमध्ये कसे बदलतात....</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="thestoryofearth mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">12. द अस्ट्रोनोमी बुक  </h1>
+<h4 style="left: 200px;">बाय - जॅकलिन मिटन, डेव्हिड डब्लू. हुजेस, रॉबर्ट दिनविद्दी, पेनी जॉन्सन, टॉम जॅक्सन, 2012</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHdaAxjdZVHGB_HSXYxNcgIRoTBS0PNEaK0UrSKZzrKckpX-3WQ2b5qrrd80-bHqdhCxILSBpHgDbFI6TigA1cwfcwAC3fIvXFQ3yfaTcsY7z0E8xU02KKWW38SlH-u3a2ae1m1rBH7OOMWi1fX4nNgorthNqSxmSid7Muw8r-2Tmbqsv_qJ6-5ajLGBY/s320/TheAstronomyBook.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">खगोलशास्त्रातील महत्त्वपूर्ण घडामोडींसाठी एक आवश्यक मार्गदर्शक, प्राचीन काळापासून आजपर्यंतच्या अंतराळ, वेळ आणि विश्वाच्या भौतिकशास्त्राविषयीच्या आपल्या कल्पनांची कथा सांगणारा...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="theastronomybook mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">13. प्लॅनेट बीयोंड  </h1>
+<h4 style="left: 200px;">बाय -मार्क लिट्टमन, 1988</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMXZxtAnqxhgwBfY-dHmpFwrhAu6Dfn8mNOh32FdfZHntnTBnoh78vjfK8x5h_wJklrhvytnGDJG2e4kAZOFMKQqyEF2Cm7fx34fqmHHzgmeOeRcf9MloyQukjdr7IigOYS5jzuKYtnQdKM_hZB5MhXjprHaaLkn-CmXBKr60jKQN2dO1vH6z_JOBI8c0/s320/PlanetsBeyond.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">हे पुस्तक बाह्य सौरमालेतील एक आकर्षक प्रगती अहवाल म्हणून काम करते, नवीन निष्कर्षांचे अधिक चांगल्या प्रकारे कौतुक करण्याचा मार्ग प्रदान करते...</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="planetsbeyond mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">14. जर्नी थ्रू अवर सोलर सिस्टीम  </h1>
+<h4 style="left: 200px;">बाय - मेए सी जेमीसन, डॅना मिचेन राऊ, 2013</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA6xj61pYJSPZbUwyUdM-NzNAgTzc468A93xHggsxn_K7JhS2UIs0SyRScI6jsNiENFpOQmhovrHWI4Kgr4ju_Asp5o14g3CEwXryBZmS5HW3HiBnPKmhcR2T0ikVlpfBYt5wpRN_naIyrM8b_qu8W-intrhs9bxK4yyX95-BQLt_NMPrg-j5imvfvoPo/s320/JourneyThroughOurSolarSystem.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">आपली सूर्यमाला आठ ग्रहांनी बनलेली आहे ज्याला आपण सूर्य म्हणतो त्या ताऱ्याभोवती फिरत असतात, तसेच ग्रहांभोवती फिरणारे विविध चंद्र असतात....</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="journeythroughoursolarsystem mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+<div class="box" >
+<div>
+<section>
+<h1 style="left: 200px;">15. अस्ट्रोनोमी  </h1>
+<h4 style="left: 200px;">बाय- दिनाह एल. मोचे, 1978</h4>
+
+<p align="left" style="padding: 20px; " ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhXJPieNxkyMf-oPu2ZcUfCQSkUAtuOTutqst4hooORwZZguO0ulenV-4C0hLtfPCAAIssWqqtQJV2FbS5Tqg7sckIYRG8bQCcE2IV1_H1_1nOknnBt5wUL2GcN_Q9qsg8-5Oz-9eJPTDUf_JaC5Hny-ANqoaelcTiZVsrxc_omNFbu1TmjBOb1iruFtkE/w138-h197/Astronomy.jpg" width="150" height="200"  style="border: 1px white solid;"></p>
+
+<p style="left: 200px;">एक चतुर्थांश शतक, स्वयं-शिक्षण मार्गदर्शक विद्यार्थ्यांना आणि हौशी स्टारगेझर्सना ताऱ्यांमध्ये सारखेच वाटत आहे....</p>
+
+   <div class="rating-box"  >
+      <div class="stars" align="right">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like" align="right"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button>
+
+<div class="btn" align="left">
+<a href="astronomy mar.html" class="hire">पुस्तक पहा <span>&#8594;</span></a>
+</div>
+
+</section>
+</div>
+</div>
+
+<br/><br/>
+
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col">
+        <h4>द प्लॅनेटरी सिस्टीम</h4>
+        <ul>
+          <li><a href="home mar.html">मुख्य पान</a></li>
+          <li><a href="about mar.html">सौर यंत्रणा विषयी</a></li>
+          <li><a href="planet mar.html">ग्रह</a></li>
+          <li><a href="gallery mar.html">गॅलरी</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ग्रह</h4>
+        <ul>
+          <li><a href="sun mar.html">सुर्य</a></li>
+          <li><a href="mercury mar.html">बुध</a></li>
+          <li><a href="venus mar.html">शुक्र</a></li>
+          <li><a href="earth mar.html">पृथ्वी</a></li>
+          <li><a href="mars mar.html">मंगळ</a></li>
+          <li><a href="jupiter mar.html">गुरु/बृहस्पति</a></li>
+          <li><a href="saturn mar.html">शनि</a></li>
+          <li><a href="uranus mar.html">युरेनस</a></li>
+          <li><a href="neptune mar.html">नेपच्यून</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>अधिक</h4>
+        <ul>
+          <li><a href="blog mar.html">ब्लॉग</a></li>
+          <li><a href="login mar.html">प्रश्नमंजुषा</a></li>
+          <li><a href="bookreview mar.html">पुस्तकाचा आढावा</a></li>
+          <li><a href="contact mar.html">संपर्क</a></li>
+          <li><a href="feedback mar.html">अभिप्राय</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+function myFunction() {
+ var x = document.getElementById("myTopnav");
+ if (x.className === "topnav") {
+   x.className += " responsive";
+ } else {
+   x.className = "topnav";
+ }
+}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<script>
+$(document).ready(function () { 
+			$("#like").on("click", function () { 
+				$("#icon").toggleClass("red"); 
+				$("#icon").toggleClass("fa-solid"); 
+			}); 
+		});
+
+</script>
+
+<script>
+// Select all elements with the "i" tag and store them in a NodeList called "stars"
+const stars = document.querySelectorAll(".stars i");
+
+// Loop through the "stars" NodeList
+stars.forEach((star, index1) => {
+  // Add an event listener that runs a function when the "click" event is triggered
+  star.addEventListener("click", () => {
+    // Loop through the "stars" NodeList Again
+    stars.forEach((star, index2) => {
+      // Add the "active" class to the clicked star and any stars with a lower index
+      // and remove the "active" class from any stars with a higher index
+      index1 >= index2 ? star.classList.add("active") : star.classList.remove("active");
+    });
+  });
+});
+</script>
+</body>
+</html>

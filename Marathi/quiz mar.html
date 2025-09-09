@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="mar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="content-language" content="en-MR" />
+
+    <title>प्रश्नमंजुषा </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="quizstyle.css">
+
+
+    <!-- FontAweome CDN Link for Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+<style>
+ body {
+  margin: 0;
+  background-color: #01010B;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+ .topnav {
+  overflow: hidden;
+  background-color: #E7F2FF; 
+  
+ }
+
+ .topnav a {
+  float: left;
+  display: block;
+  color: #000000;
+  text-align: center;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 18px;  
+ }
+
+ .topnav a:hover {
+  background-color: #e91e63;
+  color: white;
+ }
+
+ .topnav a.active {
+  background-color: #01010B;
+  color: white;
+ }
+
+  .topnav .icon {
+  display: none;
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+ }
+
+.top {
+ overflow: hidden;
+  background-color: #E7F2FF; 
+  padding: 12px 14px;
+}
+
+.top h1{
+ color: #01010B;
+ font-size: 36px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ position: absolute;
+ left: 100px;
+}
+
+
+</style>
+</head>
+<body>
+<div class="top">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW-OP3pjPuFKnH-OegQDqAZd8AAL-RjvJUCUJ4QWIA-oyGLMKX2De97SF6dhAMYVZsjHLVzGXp1X6G5SV4LeYFTufkVk-GzKp5x51gT_23AJd-d29Z_JkUeobkvN7Wkkv-ufmzm5_HsdBOvkay6T11t1_fHdtDGwFmSTfrvlz6oliSCIoVXCulgCA28qc/s320/logo.png" alt="logo" align="left" width="80" height="80" >
+
+ <h1>द प्लॅनेटरी सिस्टीम</h1>
+</div>
+<hr>
+<div class="topnav" id="myTopnav">
+ <a href="home mar.html">मुख्य पान</a>
+ <a href="about mar.html">सौर यंत्रणा विषयी</a>
+ <a href="planet mar.html">ग्रह</a>
+ <a href="gallery mar.html">गॅलरी </a>
+ <a href="blog mar.html">ब्लॉग </a>
+ <a href="login mar.html"  class="active">प्रश्नमंजुषा </a>
+ <a href="bookreview mar.html">पुस्तकाचा आढावा</a>
+ <a href="contact mar.html">संपर्क</a>
+ <a href="feedback mar.html">अभिप्राय</a>
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+   <i class="fa fa-bars"></i>
+ </a>
+
+</div>
+
+<br/><br/><br/><br/><br/>
+
+    <!-- start Quiz button -->
+    <div class="start_btn" style="top:300px;"><button>क्विझ सुरू करा</button></div>
+
+    <!-- Info Box -->
+    <div class="info_box" style="top:350px;">
+        <div class="info-title"><span>या क्विझचे काही नियम</span></div>
+        <div class="info-list">
+            <div class="info">1. तुमच्याकडे प्रत्येक प्रश्नासाठी फक्त <span> 15</span> सेकंद असतील.</div>
+            <div class="info">2. एकदा तुम्ही तुमचे उत्तर निवडल्यानंतर, ते पूर्ववत केले जाऊ शकत नाही.</div>
+            <div class="info">3. एकदा वेळ निघून गेल्यावर तुम्ही कोणताही पर्याय निवडू शकत नाही.</div>
+            <div class="info">4. तुम्ही खेळत असताना क्विझमधून बाहेर पडू शकत नाही.</div>
+            <div class="info">5. तुमच्या योग्य उत्तरांच्या आधारे तुम्हाला गुण मिळतील.</div>
+        </div>
+        <div class="buttons">
+            <button class="quit"><a href="home mar.html" style="text-decoration: none; color:#DFE1E1;">क्विझमधून बाहेर पडा</a></button>
+            <button class="restart">सुरू</button>
+        </div>
+    </div>
+
+    <!-- Quiz Box -->
+    <div class="quiz_box" style="top:420px;">
+        <header>
+            <div class="title">अप्रतिम क्विझ ऍप्लिकेशन</div>
+            <div class="timer">
+                <div class="time_left_txt">बाकी वेळ</div>
+                <div class="timer_sec">15</div>
+            </div>
+            <div class="time_line"></div>
+        </header>
+        <section>
+            <div class="que_text">
+                <!-- Here I've inserted question from JavaScript -->
+            </div>
+            <div class="option_list">
+                <!-- Here I've inserted options from JavaScript -->
+            </div>
+        </section>
+
+           
+        <!-- footer of Quiz Box -->
+        <footer>
+            <div class="total_que">
+                <!-- Here I've inserted Question Count Number from JavaScript -->
+            </div>
+            <button class="next_btn">पुढचा प्रश्न</button>
+        </footer>
+    </div>
+
+    <!-- Result Box -->
+    <div class="result_box" style="top:400px;">
+        <div class="icon">
+            <i class="fas fa-crown"></i>
+        </div>
+        <div class="complete_text">तुम्ही क्विझ पूर्ण केली आहे!</div>
+        <div class="score_text">
+            <!-- Here I've inserted Score Result from JavaScript -->
+        </div>
+        <div class="buttons">
+            <button class="restart">क्विझ पुन्हा प्ले करा</button>
+            <button class="quit"><a href="home mar.html" style="text-decoration: none; color:#DFE1E1;">क्विझ सोडा</a></button>
+        </div>
+    </div>
+
+<br/><br/><br/><br/><br/><br/><br/><br/>
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
+<footer class="footer" style="height: 450px;">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col">
+        <h4>द प्लॅनेटरी सिस्टीम</h4>
+        <ul>
+          <li><a href="home mar.html">मुख्य पान</a></li>
+          <li><a href="about mar.html">सौर यंत्रणा विषयी</a></li>
+          <li><a href="planet mar.html">ग्रह</a></li>
+          <li><a href="gallery mar.html">गॅलरी</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ग्रह</h4>
+        <ul>
+          <li><a href="sun mar.html">सुर्य</a></li>
+          <li><a href="mercury mar.html">बुध</a></li>
+          <li><a href="venus mar.html">शुक्र</a></li>
+          <li><a href="earth mar.html">पृथ्वी</a></li>
+          <li><a href="mars mar.html">मंगळ</a></li>
+          <li><a href="jupiter mar.html">गुरु/बृहस्पति</a></li>
+          <li><a href="saturn mar.html">शनि</a></li>
+          <li><a href="uranus mar.html">युरेनस</a></li>
+          <li><a href="neptune mar.html">नेपच्यून</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>अधिक</h4>
+        <ul>
+          <li><a href="blog mar.html">ब्लॉग</a></li>
+          <li><a href="login mar.html">प्रश्नमंजुषा</a></li>
+          <li><a href="bookreview mar.html">पुस्तकाचा आढावा</a></li>
+          <li><a href="contact mar.html">संपर्क</a></li>
+          <li><a href="feedback mar.html">अभिप्राय</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+<script>
+function myFunction() {
+ var x = document.getElementById("myTopnav");
+ if (x.className === "topnav") {
+   x.className += " responsive";
+ } else {
+   x.className = "topnav";
+ }
+}
+</script>
+
+
+  
+    <!-- Inside this JavaScript file I've coded all Quiz Codes -->
+    <script src="quizscript.js"></script>
+
+<script>
+// creating an array and passing the number, questions, options, and answers
+let questions = [
+    {
+    numb: 1,
+    question: "विश्वातील सर्वात तेजस्वी ग्रह कोणता आहे?",
+    answer: "शुक्र",
+    options: [
+      "बुध",
+      "शुक्र",
+      "पृथ्वी",
+      "शनि"
+    ]
+  },
+    {
+    numb: 2,
+    question: "सूर्याच्या सर्वात जवळचा ग्रह कोणता आहे?",
+    answer: "बुध",
+    options: [
+      "नेपच्यून",
+      "मंगळ",
+      "बुध",
+      "पृथ्वी"
+    ]
+  },
+    {
+    numb: 3,
+    question: "जीवन कोणत्या ग्रहावर आहे?",
+    answer: "पृथ्वी",
+    options: [
+      "पृथ्वी",
+      "चंद्र",
+      "बृहस्पति",
+      "काहीही नाही"
+    ]
+  },
+    {
+    numb: 4,
+    question: "कोणता ग्रह पिवळसर दिसतो?",
+    answer: "शनि",
+    options: [
+      "लघुग्रह",
+      "मंगळ",
+      "युरेनस",
+      "शनि"
+    ]
+  },
+    {
+    numb: 5,
+    question: "सूर्यमालेतील सर्वात दूरचा ग्रह कोणता आहे?",
+    answer: "नेपच्यून",
+    options: [
+      "नेपच्यून",
+      "बृहस्पति",
+      "बुध",
+      "पृथ्वी"
+    ]
+  },
+    {
+    numb: 6,
+    question: "पृथ्वी ग्रहाची पहिली बाहेरील कक्षा आहे",
+    answer: "मंगळ",
+    options: [
+      "बृहस्पति",
+      "मंगळ",
+      "शनि",
+      "युरेनस"
+    ]
+  },
+    {
+    numb: 7,
+    question: "सूर्यमालेतील सर्वात मोठा ग्रह कोणता आहे?",
+    answer: "बृहस्पति",
+    options: [
+      "बुध",
+      "मंगळ",
+      "बृहस्पति",
+      "शनि"
+    ]
+  },
+    {
+    numb: 8,
+    question: "मंगळ आणि गुरूच्या कक्षेतील अंतराला काय म्हणतात?",
+    answer: "लघुग्रह",
+    options: [
+      "लघुग्रह",
+      "धूमकेतू",
+      "उल्का",
+      "उल्का"
+    ]
+  },
+    {
+    numb: 9,
+    question: "तारे येथून हलताना दिसतात",
+    answer: "पूर्व ते पश्चिम",
+    options: [
+      "पश्चिम ते पूर्व",
+      "पूर्व ते पश्चिम",
+      "उत्तरेकडून दक्षिणेकडे",
+      "दक्षिण ते पश्चिम"
+    ]
+  },
+    {
+    numb: 10,
+    question: "पृथ्वीचे झुकणे यासाठी जबाबदार आहे",
+    answer: "हंगामातील बदल",
+    options: [
+      "दिवसांचा बदल",
+      "सूर्याच्या किरणांचा बदल",
+      "हंगामातील बदल",
+      "काहीही नाही"
+    ]
+  },
+
+ // you can uncomment the below codes and make duplicate as more as you want to add question
+  // but remember you need to give the numb value serialize like 1,2,3,5,6,7,8,9.....
+
+];
+</script>
+</body>
+</html>

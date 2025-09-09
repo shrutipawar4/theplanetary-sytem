@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>गॅलरी</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta http-equiv="content-type" content="text/html; charset=UTF-8" />  
+ <meta http-equiv="content-language" content="en-MR" />
+ 
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="gallerystyle.css">
+
+ 
+ <style>
+body {
+  margin: 0;
+  background-color: #01010B;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+ .topnav {
+  overflow: hidden;
+  background-color: #E7F2FF; 
+  
+ }
+
+ .topnav a {
+  float: left;
+  display: block;
+  color: #000000;
+  text-align: center;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 18px;  
+ }
+
+ .topnav a:hover {
+  background-color: #e91e63;
+  color: white;
+ }
+
+ .topnav a.active {
+  background-color: #01010B;
+  color: white;
+ }
+
+  .topnav .icon {
+  display: none;
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+ }
+
+.top {
+ overflow: hidden;
+  background-color: #E7F2FF; 
+  padding: 12px 14px;
+}
+
+.top h1{
+ color: #01010B;
+ font-size: 36px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ position: absolute;
+ left: 100px;
+}
+.text h1{
+ color: #DFE1E1;
+ font-size: 80px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ justify-content: left;
+ position: absolute;
+
+}
+
+
+.txt p{
+ color: #DFE1E1;
+ font-size: 22px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+}
+.txt h3{
+ color: #DFE1E1;
+ font-size: 32px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+}
+.txt h5{
+ color: #FFCCEB;
+ font-size: 26px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+}
+
+.btn {
+ 
+ padding: 40px;
+
+}
+.hire {
+ font-size: 18px;
+ background: #4070f4;
+ color: #000;
+ text-decoration: none;
+ border: none;
+ padding: 12px 25px;
+ border-radius: 6px;
+ transition: 0.5s;
+ 
+}
+.hire:hover {
+ background: #FFCCEB;
+}}
+
+ 
+</style>
+</head>
+<body>
+<div class="top">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW-OP3pjPuFKnH-OegQDqAZd8AAL-RjvJUCUJ4QWIA-oyGLMKX2De97SF6dhAMYVZsjHLVzGXp1X6G5SV4LeYFTufkVk-GzKp5x51gT_23AJd-d29Z_JkUeobkvN7Wkkv-ufmzm5_HsdBOvkay6T11t1_fHdtDGwFmSTfrvlz6oliSCIoVXCulgCA28qc/s320/logo.png" alt="logo" align="left" width="80" height="80" >
+<h1>द प्लॅनेटरी सिस्टीम</h1>
+</div>
+<hr>
+<div class="topnav" id="myTopnav">
+ <a href="home mar.html">मुख्य पान</a>
+ <a href="about mar.html">सौर यंत्रणा विषयी</a>
+ <a href="planet mar.html">ग्रह</a>
+ <a href="gallery mar.html" class="active">गॅलरी </a>
+ <a href="blog mar.html">ब्लॉग </a>
+ <a href="login mar.html">प्रश्नमंजुषा </a>
+ <a href="bookreview mar.html">पुस्तकाचा आढावा</a>
+ <a href="contact mar.html">संपर्क</a>
+ <a href="feedback mar.html">अभिप्राय</a>
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+   <i class="fa fa-bars"></i>
+ </a>
+</div>
+
+
+ <section class="portfolio" id="Portfolio">
+  <div class="container">
+   <div class="row">
+     <div class="section-title text-center">
+       <h1>Portfolio Filter</h1>
+     </div>
+   </div>
+   <div class="row">
+     <div class="filter-buttons">
+       <ul id="filter-btns">
+         <li class="active" data-target="सर्व">सर्व</li>
+         <li data-target="सौर यंत्रणा">सौर यंत्रणा</li>
+         <li data-target="सुर्य">सुर्य</li>
+         <li data-target="बुध">बुध</li>
+         <li data-target="शुक्र">शुक्र</li>
+         <li data-target="पृथ्वी">पृथ्वी</li>
+         <li data-target="मंगळ">मंगळ</li>               
+         <li data-target="गुरु">गुरु</li>               
+         <li data-target="शनि">शनि</li>               
+         <li data-target="युरेनस">युरेनस</li>               
+         <li data-target="नेपच्यून">नेपच्यून</li>               
+
+
+       </ul>
+     </div>
+   </div>
+   <div class="row">
+     <div class="portfolio-gallery">
+
+       <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjwZKFbHelTGu4byi7DyT3huMsD3bfpB3hHfiBoZswslL3NQGRyRt0hOT_ZumaI0ewtSN2HpLczWbfQMRZYkpa5jvytM4817lIYREkAEZ7U9yBedShBa-2PqxLMKByxShOHCsG5M5cyhjUeY98upe2b6rCmE0BhE8dCGU6GWvoBDSK2dhj-OipcfzgYLA/s320/solar1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+       <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoAUkKUB4yBkfEiGckcuJdDoGhIqkS-OGbyEG7zSDl0hpjmS1lqPskOaUZL5LAZLpN-bWHYj51GwqPmPeE5LugSTge5jjJdvDRxnzYlxzSQbaEooYaIS6FzsD1TgsCGtf8dMoDn-1RYsMMdDYPXeW5GH_B7fRe16oZUkbRsEPw0RGK4Lf7FyUSt87jInU/s320/solar2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+     <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPlI_TwXeCYsGSF_uli0cPQ7tgCoHVQlCLMSdWPb4_dR3lzWpUCBJ0Y8_bwx1cfnkwodnmU5cOTixxu_7DIPnAmXkGL-k5lec2w8vWypcwl4wENTbaKlLghx8Iuq9AHGEbFF6awfm-c7tL0cewWw8zzXuHAUn1XqoZ0osNX3xPmcvW8c2X1u8kOzTtFSY/s320/solar3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+      <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img 
+src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjDLwVnWyVUX46OgfMvgzl41xLOzXNcaig33Og-2t43ww7liWm6U0aW_QuSSrWO3WY3AmfAHD2mM6_ZGT27Le3dT7iCDu__qlxeSBltmV5GLBzTGVeBr51jzC6vpsnvzDshYBSJc5XtPrYOyKFVzc_yFuv9AoSWiibIK992beX9nJkVNfiwPO0t1g8tdk/s320/solar4.jpg"width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZI9UEU7DIulPOZqmePkNGFOcm-eZJgyeFVOa8a4yGsBm_idHkqz_ohhQ8HSQW_q0f5L6E4M1dOLGdWUJuwW2kCz5vI9Ds2MBoZ0WuclVhq4Uy_nsDUk6TqLQs2dSBhTh0t-VZu0LyhodjMx_IDmQGu87i8a4FPJWVW33sZ2mTuYwmmK_IWsM8Z_Hwfg0/s843/solar5.jpg"  width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUNn-FlBjzi-UqeeWTqbrXDdbOb7jsyd_xRCAhTHj2GBArH4Q_39uSOvpMmIaP-fnwgzO0pBUq0ddSLnkc3ZSEsfXVFjJ5Rp8kjrpCBIO7Cf5zGC70NfwwYq4uV1M-_V_GjODoB935311s0mzHbWd6amXQ9HY6L4dwHFCr8iiAXeV7ZuG8altiBt7DH4Q/s320/solar6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+       <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjd1xJ9qt6PZN-gf9-cl1m0f8V02wXbjKXwTFkoAkLILuRtXVPkdbWrNI10qFd2VpBuc9Xg5Blf7Po3kGFFh9YDxqIvXq4g1SuzVEVmdhJtv1wdjRvPrhEfdnUqQ5ZNR56_ciQ9KkNrI9BBieei3UioEYy40UZVjnxSwCZs7V0yyHZrHB7OQAR1jxomGM0/s320/solar7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+       <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO_BinqzEh7Yz9T3ApT64AY2KFQodympFYDmGKUniJa9FRZjYWgyyKxpep817-qK1sDp9I9NtK8eb8qMuek99-E7tiaT775l26rGbH0A3J71zg_ubaa3_NLDg-glpnDNOHJT5pv-o7CdkC_zINDeN1bAmoDyet4Qtz7eU-QzCj7zLvLzcVVIjR11tIQ68/s320/solar8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+      
+       <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvCEsMRssJLhJC4A9_LXFW9L7o3lwlspug948zOh-uGgHl4Xq6Mc7xMTpoFtDHZsbj11r2IPMnK13JWGH3htA2dZ2D8f_RHBhtBZMoXvQIqxSehfanYkrUv_8LOGUWp3sAj7172XjUo67knScw-JIIK1ohw2uQGyfoPDL6YxNvUrphpMyQsbBNjPUyv3U/s320/solar9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+        <div class="item" data-id="सौर यंत्रणा">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiljrR6zjZXrMSqnqo9bLe31CBRaA8BS7yz8FG11BLQVLQAhjp4waVyDS4r9o47dBZ84c-j9iAhBwLFQcefl6G3x900oIxuPQVzY7myNbv1D5hgOzGkdJMuKKw5K-qovuCs2O4ABeHaBEYZQqFgeu94fkuM9v1E6DoU7jzpeQQZyR1gYRpTbaZiggItXY/s471/solar10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+   
+       <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjH-FgauaI2Tg69WrBa9-KXs3FAWcUM14BMcjKFXnpI4lbI7Zaj82RmEFkze9nKY0Ei3plGzGI34C1LADhxgr7P7oAonJB5Rv4LB4XewavabMcgMWFRXa2mEiY-rKJoyEmba1NiiTFVas-F6oWNk8AW1Lg0Wg3FnUp1tfFeeL_jKINIXeKKaFmKfOtYxj4/s320/sun1.jpg" width="350" height="350">
+         </div>
+       </div>
+      
+
+       
+       <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDK7s8sXSt9_J8P10Cjem43dm-akdXTK9S2uMCENnux5O7-8R-ykzEZKgpCV_Y1iZhFZUuqQlHDOnngz_kJ6xQ0neR-aelBWJQAoD9pXe_-HQQO-rgGdsIobWBwYJeK-M8L5TOPzXAWkgKmTGBTGSdOVo3tSMs8kwo-bpI69IqyCa8Uk3chdIYcCHF8VE/s320/sun2.jpg" width="350" height="350">
+         </div>
+       </div>
+      
+
+       <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh59i2Ef-jMbagBVf81a8mp3E9o5kmfBnh7HcNzPfj7Dt5Gd3S6W6MX7k0E4VxxhHA51T1Uw9Hc2OwPtES0N83AMoMuuy5qj7STpFg3NXKvdMpwhUezd7C8Fx4DokHeWziuGh4XdgkKin-VRR9DMAeGGsPnAmTHe9cVFbKRUIuMz7jU2un7BiPbJ54wZA/s320/sun3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+    
+      <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEguZ66AtdZR7ikaf_GwRX2RQ_lnsL19tcxeRyvUeaZNhSV8rhHdIYBBaq9Rhl-2YDRgGOe6zksGkeC0590YiEarHl-mI-TK4ccuBUxlb9w0KttgPl-IlqcvhzjX0hDcr1vUyiNMkfNJqJ1MDfbNY3tehZ50o0TqWUXi1i8ckV21bpctsyWpsjkES3YomzI/s320/sun4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+ 
+   
+   <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR_mrmYiSzLXq5RmvDuI6ktsaqMPyox39uQ7XhPgSMCw4vKTl0zGfD5HjeLumsqmXOh3yS9QNet1wSbXz85muPH1pcB2-wJDij6kRqJE_LpM_7cafcNULAyVyY6F3MetoekzjQtvwRuoJP-FNRv_xdfJjQzK8vaKwuVOi5-jRrQ3Mdl-xFbdTj3EpF_Xo/s320/sun5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF0VYfTDOPkX8nRSVjiWeiaE1e2T-OORVzuYTscd7rr_FoEsa4nFTROJAMtzwQ9EIpUePLwQB6hupDfcTWzZvgyGcpESzSgRDlTjH2YDhxT34iyHEfF5bqtb0ZowslFRR9IZfTNcD_G6yC0kHAhsC75c_Hata6uvMRwxx9Kd-c5tFZiVewOhMbGCGvTso/s320/sun6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+     
+      <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiC1UkEGdKPmVd9-F0wZMXiJ6Wc2RGHy4EGn_RRYhkcVP-hk-lfzacpY81Ei2_6JhFIB2_kS-XLxlnASXxH9LUMtxZhSyLis0l_BS7g10Z05mAfjBQwlAJGySufA0D0ZoHciBqlfZbtDeQ8XqodLnwm_Xr6cqKI9SD00yPObnqIzbt87Mh59NVWis2vsjg/s320/sun7.jpg" width="350" height="350">
+         </div>
+       </div>
+  
+      <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkm4skZpXabEFI4KPZhRxpkttZ5neNMgN6zNfgH-_fXng0MvouYZ__bDRjOwMLQodI56wb3fhUmDAWJu1iFFShh1JqR9yqxLEUTYRO1G4ADxZWYcfZmhOR5SJN7cOPjaEqHdNhcrQFH8XjboeAxqP55qxINAnOMhOTZPnOpBHkpsrRctrtlcXp771Yxwc/s320/sun8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+      
+      <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgctkcyroqgwdqZSJx9Adca7euJ8us5lrdAbpHk6JcnjHKz4PLkoFYx289YVCXd-QHOcaIDG_0jN6WmbJB83QPN-l9JlAD0JKDoSDq2PwWD3yF7pvsMnX2l8mXbMJcmPkeRj_FfPigsB3sqI2OCg2cpXHSDQFeyo4lnIcX5EBb45N9OmcoRYaz5mHzHnXA/s320/sun9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+        <div class="item" data-id="सुर्य">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0tAGJZx4ttuUfhKwf7rGnQZkNg27Rerp_uBwX3pJkx9op9Pkmzq20Vi4OBuAO6LhhnhaWs7M6xFgy01iBuTWWua0cvC2ZpJG-m07fcbVNSc-_Uvh_HIUtobQ5JvMoO4zbN5Q5SBPbN3shyphenhyphen9S_Pid6YoTmFzrscML5apCuTNo81Vju12gAKuz7YX7ftIE/s320/sun10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNKRPvWMBBIjg7yL6GU8wMESXg-Ke7nvcxH69PuqhdzL0PKY96yvcgz0ntJ1aU1V6PyqCfU5bwQLTgODLllNFTeBxiQIdWqdlXv7OG5_v9mmzusfe93rUFwOE4zmDg_FSGSgCKNlAAJjTVhvoMhb-2YdgNPUsc2uINfHWHMODvgm2G_D2E7SG3WqIVAi4/s320/mercury1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx-tOvh096tnmNgkSPyjhZ2bNIG5nGt9of7VK9vNCHC5LGafIn2EHSa8l9OfnG0BFruPm3wRMAPZdUysxYFBx6Cwoh7MsEJVGzemrAgBOdSFLEcpNOZU-hkxnFeIx5F_foWrnVEYkZixTYDaz4nQyy9EpdHm06o0NsR-J13dFAhxYnwuulSp2UTTp2XVY/s320/mercury2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeD9Ns52brpMMcHLgBCsR8lIKeDG4AAtc5N2bPpmorzIuPjDOi5Izr9fSXZgb40d9CoKOFPvsadoT2AjegfhF5qWI4D0pzPO1DW1-Ee8YaArfltVtnhM0lCYT5X75MWe4HI26c0oNJQ43jKC-ZoU7IKpF4K94oJZDh6K_hYYJCTjZ2qKfWGH8OJ6__c-Q/s320/mercury3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+     <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEVFE7IleHV1nR8LRXOTXtFGdU0hx7xhB-4p04ik_SXr7Bq9c-eLbxdkiDMEN7uNMgwrOTv8LsaYQ8bSZh9beO5789pPn8qTqy0qMxf8NbMfT4te3pvkgFkdYxNsthV9MphUhfrVkKNifOoNaVwrahnUQpAQvCV3cXn3QQqUSKFRORrYK69Drs11Y28OA/s320/mercury4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCRMXkAPIWfA6GjORumXSSVT2bmDb9lkA7P6RiMJbjcGLeXIudrPi8DzRpgMuidf5xLlCWZJ1nw01yM5Q1SsM3XGgp9rn30FHYs0cWHDb8xkxdK55MA1qN7y_CCmAx-jh0wAzxpkvYceODQfLluOSx5pviae9D2zF20Zr4Pb-q9uVskcps9KoBExGBIZQ/s320/mercury5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbuaMhpm8S_lVfYZ8Qsl87hwNTAVfMr89_9tpQjvmyA3qm6riQpOrt_VHeESDihTCrKnGaTCeLF2Vll5znROsBOad_YcTqVHo4-f374LvsdLJjjHdSt8FhrN5C90Qt6jdUETK8VKBO2EAZVNLgl5AbM4soW15ntWMTbrv7j1JUxYUcFMkRF90rfQfeFo0/s320/mercury6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4rjeRlvKBVcumm_y3Z89mDiX8C3vPN33aHcpfUsWqygx955MqtOtXsRaBcvT0GUlMm0Gck4Esruoqj8oRlSV2ysPBtT3HKjZdh2UO9Vvinx48-kxUZA-YibPQQLsk2sAcMvXWCMoONiGkcsUbbrKTLHEJ3YjUrOqcUPQLaBUXLukbpvqRET08nGqbXNc/s320/mercury7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEju3jMTjbtbITfYA5dd69l1H1PQfwz9AXhCjHvAHYLrDTSBS7mNOSenQwYnhoozKoixY9i6uLRR99W86Dt8QoFBg_6IycMSG1HJaBjmWfQK0oMuglMbgcd2U8xspVG5plasuPbLx-Z6t7iuwzsnIV9r4eNZjIE9slfnOm6WTz5MiSEpoW7Lk0a1_6vMu_M/s320/mercury8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgO8Uxl0RW0NrqoB7Bfh37HUh9yUSZ3bnQSOmmxkNnFlmz_LR1Sf7dYihR7RmnxCW0F15aiNDIncZLsxhXQieZVNHmn8EBQZ64SKl7SikB4hx9PoFg6U1QGNV3kPuBA48qmI1gNq5ElRkL1WC3jm71B6FKV-naHrZ440iDvIIMgF-pXNxCAjxgv7rbxSAQ/s320/mercury9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="बुध">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxeczFlV2bGhVCBCrEpBZC5SvZ4Pd4720JRsibKisZakM0uXSeRRrTYBxm32qNV0MV9cV1xSoZQhCrCKR2_0MCKGeGfWyP7m3vaFI4idi2n3QEbIsKuJ4ut8kx6QGdUo418-JVYy7jwTqz9KEzV9n2wddZl75KCmk0D_Fk1hDJe3jvwofRnY6LLh3-S4w/s320/mercury10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+<div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyBShr936PqYVH4Gr70yb1hazF9N_1GC6h1HIPeUBrW4CfsN868JV-MBA59Vr2P6tp4bHrz7P-HQ_twzhl2oweybSKvlH59ZJkMaTYZuV5rZ7MJddQKIYB5vX7TIk7RCaMlE4rsDDtP8TAHUwQRIHb14ljww_i6E97ZF1Rxi6_e1Ij4J6rFjHaNedl1LM/s320/venus1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdibDZBvH-ELeDo7OcMn6_kkTY6lYe-YXd83pdrC81lofNrAgo2GMyPEkxUsHyQ6jlqyrBVUflL03YEThG9LyuCBPlD-IcZWe_8tqzkPB1z6Bu6CtIgr7r-oZBXV-T6MSyz4JsCETGlz4ZKcCRBRAYUujUVLazNZ5uWq6byJFk-zoULmHwXacxDFXi80s/s320/venus2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5BkMO443m5o1ig0hh6qxWxT4AfaL3jbczYs2vrnAs0OwadCabxRBSwKIcdSCYL0L0xHeJQ0fhqxAlmnP47RegxfM9XeZvcrlOzELd-N2CyVh-FHVc4HGTeChJGriNbBGvAji4HKkyjEGMe8JOzs8iBo6hV4PMGWJm4IleuNGN5aKMadWCTctYy45Z5Fw/s320/venus3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+     <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfohyqt1odb3nm03zpdvhQHBYBCer8m7_fRB049xTJ464Ys-gx3ot8u2dEpWjoZ-buxLXQFnIL7UKl9gS4KcZJgamVAWaVzOcbonprjN00gyPhB88i-vjrE75Vyyd9DePXsjjhfk6VG18Czub12vwzAsf4jJdR77HV42trFrCGRIf-Sx6In2PTINPzTgk/s320/venus4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhbhulWi9_WLQ9Xggscq6mHVjXS7emObg-B76B766TgtmFyK3kMCeB-LVP4-1O54mOisTUHOTlZih0E6S7xmcxdSF-We2ANTsN6AFfQpJJI43lghyphenhyphenMtTyaN8tHkf9Qt9gARDLSgOCAqVu8GulSfWJ4YO3Ma8Y0CUxSkj895AFKPBSEHrvp7nMN20D4wDj0/s320/venus5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRWASDrQVBh-LdCLdUImO-XavusPX663NVLKrwKZr77TdyxIHLkKuyMkqa_Tz81s1Lhw2SXm8k75VpwANIwgYU82p_1hIJ8Sm7LDkoi_fU5o-jffebgxSPMXL46d0ZGMIikrSqGz5CEgZoa0O3SW28PcqwqVDqop8epbzstWtFRstXV8QdSzbaQTxsMVo/s320/venus6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgulHPj7Cfy8nsO6FLzSOM29Tn9nFenzooT5Sqg7pQiXnwHf07bg6HXX3c7hifdmJDynFkWhfJOFDqZZTRJaYaPP82BHrg9pgSa09y8zUcuGjU7E8mtOLONnwNE3i-M2YZEMn2C7cPUtj-EYtbBKSumvNAxfy05PfDAK43KqFCNrJgmIKs_UC7OUEJE4nA/s320/venus7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVumZS5XhQndQvz9fUZEcQ-8NZupQexQY1zXcieMgvkJ8njormRY3k3YLpFS47RhAdPsE-N_RHVASnUD4bpZmLdAcT7o48CtZjpVYLOy2kPiKhHIlzWYR3kYJjMZQhm1tb7miS4nwrG_3Q2wSgZ3J0V7rqXGmpzff4F0b1KxtSh5JyS9uFV1UolQkq0UQ/s320/venus8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh27TWXJVADRlExMY7ZOwqW156uUwLFNiNyuVeQH65a1n0wci6YHKlt2voflJSIh_xkFFwp0jSbHeOn_07fZEw2LHjYj0fNsGS3QsFHIgKxTpkXRhwsj8MSMNQWGb1V5OtW2xYjYQJ5sN2obzgZwyIoPGFIBw_mCS9Qs5-_5XAL9e01yJji7eTAqefTKwM/s320/venus9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="शुक्र">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFAGP1Wc7VALqUq2OARznBu3hVAa0lew9-L_U68jEnuE-dIls-_9aNmvqE4dAANQ7MbaubkiccILui3wjr9IMAJRWP9eCc1qvbP54cIWLw1DChF91aVRxfIyHd7EoVjVfGqYytFC9uGBhISvEvhkBJAtsXqadaE9WNUkisRzWHNQQcBfZQ4ojG-symLec/s320/venus10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0lKnum9Hnn_HO9ZZo4Tbig1_7M2EssQQ4ydyjbtYBx9a2kjf6X4VIxMRfRjW8rjmHf-8254fQiGcoXcCwI1vPQfYCx_VsXHjXboMLRkUCE3kCT4yjtHmp0VjIWhmJaNlONeH-P3M6D6bDU51dABSBsg9OIaxU3Q6SgbLuSOYB0rYSFwsab-rI1hjKfCM/s320/earth1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVWbqrG0Deb-KJPEKdxsuCEN0cshfFEKEnbvCEBbc2TnlUlxCiY9EgbOVxfYKUbsBu2D4jNPDUhyNvFGdqqf9SfyaZIPcNnTaITAcApX2NhpLje4SkNrNtKqQUMzNRpsCHk8PPCV32rRdLvr-uKHMlygBlK1I-u7MxhNcP3isIhrd82n6Sv9hN42Tch6Y/s320/earth2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimua6PjA7TN0KGtkInx1nv2kz9Dsumx-Ve-4nEcPQQ0UGkogTpOcEufC7-V44SbfeD_epkSkVqdPo2AYmrCEEK3JHTY6j-DLL203L_DqZP1sKDqesGN_EH_fOVwepv_XeLTBRL0WleCwSEYekGnm8GZXsOmp0cGpkab9ntLXPiJmqd0AAQTXXNK07QqGI/s320/earth3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+     <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZV6vDidOFR8XrqR6LYZ0PagT9wzRSo6HJJ-klsS3E620DUCF2ERFLLKo8kZZ3I14rl-VYsjCBgXf-14-l2P2nOjDAHjMTuzqDa1slXvcuc3v8Rg2CZQP9zcFdbVkMcIo_CC2GjXOtKTBBOOEXtDLf0oSLYb_RSPWIZIjlYsFyQu08EmVHptdNVeqLkIw/s320/earth4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikiWBp4wpeI6FNv0gvochK-dhIzjAJGOq_8jF2dYn3MkQdpy1YyWJBldmseILJHLkn6gQeahFPSww1vBMPBFFD-zRYRfp1VWN8pXngaUScdOwAKu7t4d9xQ5kEMcrUTb9mcnpAbJNUK3pCxAqa15emVUr6u97u3jAaKofi3VAfy1PfK_tMdmgGI-darQs/s320/earth5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJEzd2DyXWRrNuJTfMe7ZVB8aYIKwzjvlhLKnPXrhSXzO-imA_USIMWqEyQOcfNesnOvCXqEw2de797kfdlzgS5zQtLDHre3lSmsytbTRJQFhmD22SrAwr2pI0XdWNoOr0QhLpV88Q_pWflv12Ua0-ojVVUQCaqEoubcxTLSHiSkWDK0ghwBrujQ1cO44/s320/earth6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEI8KNRr4inRAAWVdOjQTmwB23E_AAXKX9zDVDwYDZ57y13u0Cg6tmu7teoY_BThQLpBuNFZeaj4BzaQvbaXnDV-J1q_Vv-oG_NH0NPkEW1DQ0UkKWmViQEPRzUHTFFLLfkQ7SrwnYU8r8B-IZ_0ZLsF_B1c-pIBk1z8vP1VWDdP75HbJKLofIMwXgphI/s320/earth7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAk0aFy0LYGQojSt1GsJkrJCzzTNOFZTKQhWp2khxCjs7BzNApH7oINM8W4NSLGgMXSlSYkNmZFrPrJ3AbBByTfcmrlMab2v_vzY5ii7M1UgSIzzE2CLEOxsE6FzhmW7XsGpBoBTwEy4eti1ufJXGFOaBd7J60Bqrfm1T-tXZFvMuI1KuBY19rPrD95lY/s320/earth8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0iBajHWjmLlpNf8n7w0JokrXGa5oW4_dnZLpfnUi_HkYjY2fWOmclh-gvMtWG7egkTqnjXl-dpfp7Z6Lz1CAFiewsSbfXVTj3Zt8bNw67Kj8tfOm6xgRKilswx744KikMe1_XfkPoPY3Le5IbLFg19D7ZUusmFulvW-mmdyiTcrdHno38QWCrZc-eegk/s320/earth9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="पृथ्वी">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzrlFIMNLnKbF57kAyUgU1RjJ9IsjFsSq99qX5wXuhGJXDK3LiVR0SoQOUhyphenhyphen2mv2bQlJBsxvU6C60NucLScS-05YcH9Dy0hwds7FevFyLvOiifNJGGmYiq9XxO-T9X14ZB_0F2zIDNE3dkXIyME-lZmgap_k291tljJPtdO8-JpSDZEr5VMwJRuU4l7B0/s320/earth10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSZ7rpZ-tYNHxBYjMv1Tlh6hCuBrnoxCSeLXvXvHMfRDo1km4sOxa-5n45JSspOCtj9brZ_k4HqzWBd4WIN1rl4S0CqNmSmyf61lRs_yj0XMFoTRrPn5y8Y4qBo_84l882Wno6IfaEj6KMuO-oq9kBvEv-uUxMJjbkVOkqtrh8c8lsxUwxamn8OjEVq8g/s320/mars1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEisj_mZYjn0kQ4vgvKIbEKHfJsPSghYwJMNRfe7MJuRFQ2kcUHN10uahTMjdA06c8jSXMr5BdccIiiTzyqCcdNHI3JmFx51rNXJE46LGsP8v8PNf-yD20YVAevdMVZ1yrnWqKHHKAHJFmLWrXuATXFRfP2FAtMJ0hXurCyhmU176y2Ek_VMFnjy4HWYNXs/s320/mars2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTBhAxRmlKRFdy1Ig33rOTJIH48Ywe6tpm7THWphGcdD2b2rSaVY8sEsHjWhiwuXOz9BcyTUhgtMRnTCqpytuKq6pFGh75KMoEnKUAZkE2egBPyxx640WFZHo-fD_NiXUediqy18q29MSNliuDnREJTcLbXVt7E0IUyczOJT_q_OHV7pSqYiOpqRlzvok/s320/mars3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+
+    <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6JOu7TCYKHS6uhWWh0Om8U9rdGLRgbI3w7YZX5tgrrzVGYi_ko4B3m8zcXB-XGJ1JG8yFj4WZyTJgNygkzRt1UBdxEgXdDqxaJK3KL5i94XoMV0yEojjmLSvvQmg7MSAzGt_bz6Tn5Ng7JQ-cjoCzyY2l18-DfMa4iI_GqPtj9CI_JgNZJfKcQTpiFGk/s320/mars4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg18Qbakvmn71dzhu_78Fy-q6kYCMbwjy1xfCBIzBrnsEO4kV0nIzv8q0Y-a7mcdFsqJHbqhof8toIpKqm2Ciy9vsg5KCkVgGXQMFpCrJJRMIKRlMhWPDjahFP9Gsns37pjTsEzdoID-TzAGcvsjamIoXYG2HWJXwyNHLwC5Hs-6bevwb4QX6Jofh8-nQ/s320/mars5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOZ2y0QFrse5_e9lB6K5y0Jlk8rhoxgTdTARD0x35ov6a9_2nHcJv8ykKEPUIhOyRPzIODK75CA0KcH9_etVIbUqKxBy68QoXrNWFUIttIpDj-R94N7Azau2VFyZoA9b6dz1P2LrJUSCQu13Mwu4vhRVh37JqNaDlN6ulJUFwJUrDnmnIagr4mNCMg5a4/s320/mars6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj78Jco2vM2NrTmch2ckhYdOzzwF-3LsDFpKWu-AWQ9h-cOrfZsdGhG0EO6_36Zd6FG-FuVgS22GMM-_EeK8GGq2ACfisT9tcAJIpGZi2Yvg55v2dX9r65eQYCqsrAqfOn8MxHZLAngRCuE8msG54-kdspLWTh20ZPkb0yDeuCaV40Eg1IBSdWaRuRK4DM/s320/mars7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDCYz3sO2PRXSe5M1EkrVWJuzMb58unBqXjMiGWOrBE8AAVARpX-SBuE5cVVm4s6LO9PQRuc7Us1yDp1n8kk6do3HOlRbSuSadrsAMOShp0nLogl9lGOXluyPjCRaxRJ7nd7gUj0x73iCyeM0B8UwBLtmXBjfULckMin4w9K1UZJnMVybOC9sk9obU3ro/s320/mars8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiktyQ3_F6LW7eet3kO-Y2qScvKwSF20KQysQQ6XWu4pc0IFPYTI7RNb0RZZvqmm93KRXzFjJtSSPtNuTcQAilDPpeu0m6PJ8oafBH7XadvX4qzBSZnzLDuERcN4B82XuiCWFLL-3auhYyyacJkqSFHrcWivwjhxPpMoDv2M-iIzPXk2O7wGiBGJHp41bc/s320/mars9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="मंगळ">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTw9t63cfHRVh6TmTqj7osw2AZV_vTQ999cCgLOmR0CP5kG6DqndZcJPASbn5xOOQjaqTftLFS9zuZ7I3gUAWD4oq3GacmfxZiH7o0t30jDi3ZKxve37LzK6o-c1sfrQJJTWtcl-Li8qRKBrW3JxXWpeETk0rU9Xz-ZtmgkT218e9NumY5sL6EyEPat5w/s320/mars10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjivAyteyX5vjD-CI9lpRIRJeGTggrs-egy05qYDSvo6aFXH1N0AjBp43SaQUUhWND-Ou3hpzUcFKaGnZ8CJy2EpnWCWv2Ru8_vEndHQS7dqnmpyVb_LJH_utUV6OnkgM0uGx_PtNjADl79blCm_ReJecIARwxtWvvrgWH8c23xRhpOwLHNL1Jf0F47f1U/s320/jupiter1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTLIYTV-VOoaVHp8D_IynIPSEgLoOery5mtTTwaujv8cE-MTRmDR8jgw9A8txuSR9Yv1PQy6Wh_ioMKmLcmg3D7nr2AUPa44WGc6icyo-5sIAvx0OOnIGq9bRu7IHda3JpKrjJqo0t_NRBFOALl0Yhyl6dNvlsP2x5g-2fRV_YAAPgCeH5Q6XrD_gr5xI/s320/jupiter2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3aD7f63SISVNcXtNTAaXcJi5WDr9SGwh_ndICPRXSrlVg09Mqq7vZeAylvm0-65Mrm8D7uJX4nUfV7CtWNBKkvIp46H-e5xnzi5oNcuRz9hL_e2T6ilb-hcFfxTw7ew2FeX2rt3CFWC6gf4DE0I7ui3di26tYbwA_9mIskI0-99gS0ed9IhLjR-QzfgU/s320/jupiter3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+
+    <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSok8UpxnvR3sM518-pTDtCJ9o3sUjshTLS1M3mvWhqCHVBCNSMNszB831K6lXXg-wk3RG4BpSXfgsGCXfR19wpXnr0sx19SWw9knVZLYcC2P0oyiSJikby9Qd8L4jCPhePeJ38Ucw_Bh8NQSYjqViKLyydVtMuUQiByy4a-eGrmhDYxFlUmbbluj8oos/s320/jupiter4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEeusK633gyneRyTSL9vwOViY94VngEExJVQ119u9D_v0vDemhjbXJI-7qLXVwQY8b9_Qma95XD355P2pJui8bUYqRiK7BMxd9QBls6WzKhgg4A9GVFwMxVfrDJ040bqnqE0-_Gr9CVzXnfdTsTXdgBYy1h27oUHS7YhjSlBttKFHR3naG0kNe5n3O_2o/s320/jupiter5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijo8aerNmHVvC9vJYozXo4B4xTVXEYvRHypDkHyBhFXXWm4kMZDUHGqqjyLB0EH3ltvjtb-1xV5ykFeIT5129Jbz06DKRYxZbx6eRTPzsYFv4cLPoTgljHSH21xkWuffGofXBcEk3T3SJIyZoUBPlRsbeTHB6E9xWMO0gxxfSNQJ1jArksSwgxeJP5GW4/s320/jupiter6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8kIT9ESTDWAvReCPM7PaeYppU7L1KtK-ohghM17V5D0zsivWrGb34Kb_29NNoKZyujIMfcFKDwQjlFvcwX_OrBHUjDrDAA-Rur80iIYISUXmg_r2BLmMD_Fp-gkf97KWXNZ5YOqsjQ4YiJ_4IkDRkw7lR6xCZ6kjivYjl8PMpCqxRk-L049S5NVfxZNk/s320/jupiter7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiju9_MBBF2IY4MT3BedUTCEzQoLQdhLmdcdEi4iUSYiCxtqCUYH-nA2Pe-jPlPuFFTMu58CZPIibKz3ORk4vmMFTBgu5HN82Ki-hYo0sXzwm9PRu1wTXPvDzwpQbL4PS5zOxBIEOql1wJm2XLw572R3GujRm1YhHPPNwOcZq5uE9ln8k-a9o6uuTcjKI0/s320/jupiter8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhV4cOODKAnNqehfg4uQljSrOdhb6zBxVrkoB0BA9qJWEvmmfg1D8WTmssGIIwV7D2f_IHRfBSFwCoiytVVe4UF04cq231Dg_NT4hB5U8GULEsinSxeyaHeWjyW4544XLWvzxBfhzn6XJWiSRAMzrNbfZnd_pFmFEdQiM9Pk7aIM5zifUTC4iyKRwwP4-4/s320/jupiter9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="गुरु">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfTDSyK03q1pGXj7m-qPQKMfrIEpYrmhS7UYKQ46I7tAQ0cBU_mziWmMQv5YGljXmabW8bEPXSHgEqFSvnDaUmUjZJPWM1pwhh3_7GfJh0u0s7IjNzZ6xLHjpSzZJ89IoDNOxj9nJ7vDoDTMj43-ht-bI1Ya8R3Z7Vhm28RGqEc09V80J74TBH3IQom8E/s320/jupiter10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    
+    <div class="item" data-id="Saturn">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiF94S20F1n2tFfOdr2NmDJyYVgNHE63Nl2hFBLvVWLjK6dZQ04gddaPSp8oJwkBZHx582HogdgcVGhhLg-32ixHd_dosBgWywroD5FbTpzhvQ85rmg847cq-3Kr_oFEjNObk8m0sjdEmLW9wml0e9jczLCB1YtW6stQbU03U-zjwaUTkuUYIqKcpWQ9Xw/s320/saturn1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioN7kLSRgi9b7I3rH3XKPQCJHhHVgL8fmZCdCX4OgRq2reoFml4MoMP3He7Tmu4ld5aSEl8ssnNR8H8Ith3cB8mEoK-kyXwniBaiqnFMqaZkVhVH_Pz8MeQr4Oo31FeVjydGQrW4s5r0ujZdZaWyGDA_n-7CJCoLvYqe64yHZJwEKk7B2nuZkTklF9QqQ/s320/saturn2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPW18nO1u_a1IOAcvp6fYMIVklV1DojUFgVbM68-SEt1ZArh9Za2DCU2x1qSvXr8J2FGfCfh_U5PwRDjUKCfnm644-Cn-x534WbvnWWryadmGPjLiTBlW_4xVipZFTq6HDnW_2GQBc7pxbQhSm7LkG_7bcwKt00iv-Qx0i9RiqFF6R44dKzEU2PKJe4ic/s320/saturn3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+
+    <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4mW3Mi0OxDFwwFtA6VTxNGTAQwxh7kZUP8cVEuQ3KdRokNGA2G_HEoW0zEWTI46hyZ4p06MT_kaLhImIF2UHzbOOpMl0iEcvPWhtN-sTmCGNSIl6dmpJzAaJhhi8ttlMdTLwo8ogRPhRNvFfJJ-CoFYPCgv-tTfERarLd3Qrz1boYuhfcdihvK0KKGjo/s320/saturn4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcDxR0BWRSXDZDJy5jCH53T64_mgNul-tdUHMN2iFhNM3aRIXN4ITT81XLIRgPgyeEWCkt4Ffk9ePEw1U1tUpaM6SLjjeWMfHZTXVKkYbwKpVEehiGc_CYVcXChb4nijgTiza6XybV2cJ9F8tDSHcrtr1uNkn33B7E7lWwoeDzOSzX3HHYfM3Jy271Ba4/s320/saturn5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeX-PaqbU06bgXcb8qd2wjoQTLiJFC8lxNjTZMeeAnFItfSuCA1-mfnKZneTieqwLfml-ut8E4FhS6JD6lTOKbZXuDZEKLUvqhyo7WRGJ94kgT1qsbRDvjfUYEhhr632kU2MpTW2HHbZ91egnYDNgZ1Eqx4Yw-Tcx3tDUoMhfnOXjTMauDWOzCwqZ-yK0/s320/saturn6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRWnueiVQ6MpW6hlTi4Y2pre7CWOuqSeSpf0b4lVzXbk5NPAkimPD9BcPj0nW1LYDaI48K-uvkMhcs4AKRFEPFfNH9_8GF6g_T1mSgdp_Ir0KqBRfryfh8tdHyTLqB0CjbqN3ZTGKqkSIDerO0zYRbqqt71mK1in18qyoaKTFOBztzztxOSTaTrk7AKR8/s320/saturn7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMsN_Sybf99hsnWx-QNMsC3MWuwX1pHSQA4JKxjrnbGfGgGA1KymYYNObJYo3xY-nJvvClHehSgbSo7lfbI-CFT7g1Ew2jmgPEtVyWDSR5HkYDTND-PdEvz1a38xuq59GVqvV_ZSGpzzSQxWkKmS5iWWBN49h89XPlHBJkrFd8TFOI19DXuW5_VBHxcyk/s320/saturn8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgOPPO25cdp3iOJLrYqr_X1ItTH-MTdJuoSCwH8veDwqlYz6qTK7HnHQ1lQNTAoo72EYxKkKG8yCutn-3tdZkezNaZ8NR1X4eXfmC4fukeWc5USe463lmBdfGYMN_gtr-jlO7M0PxBvmPj_rf1QuziF6V341k98wSVF4QCjAKbJbsGphggjHcVT40l3-GM/s320/saturn9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="शनि">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhExvMuB-pZCsuuYBi4qhl6t5Uh_V_dPEIYn43G8hBMrMDwduRQMC83xSaapzzs-hJFA05zvNWPy78j-mXl5CHoTs81zNc-qUeWgvlPuI4XpCFMrkw79EVD74a_jEOwZzLqRHDSEM5ipsqUZ7axCQh3QEbDpHOEdeUfp64uSGCoiyFEA214gBI1SK4lnEQ/s320/saturn10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZwLDFkqyweRdDpQjK3XM4qR-4KN9ZFHX4Ykk2QkjRAfTWv2jBcliuuGeepxwSZaR1dj-bqLIL38e9xXT94W3pVop1ijshxtlFgbH0yvymv-tIh-AIctwcL4xF3y0oFJOt9-7Njo-w8Ar7FWRyqtTZY1Y5p3hGaLqfjkh8lXYPPi5Otqd2-xpY5ErnhF8/s320/uranus1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGixM-CLORcXZ7PWLm1Z5tJ3-K9mK_6IU7cE_ImdP9HXqgvwInU3FPSV0Ot1L5WTfSrHnFYst7UHt760sL7ro3j_auJ3NMNlmkJY9NuWCVNSxbAsTdWhBAd2RWiuB16R0rV-8l8DybHoATiYJ7ShNI_gWAd0R2VbTwSsqU_mkpNgyAiN3pn8CIjhMIkuU/s320/uranus2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVUc0MWTysMTiNNe1vKgPMOrNGFXV7RBFcdorIgSfrOILp7hs7akQ61VQbrB7Nv7xh4SlVfBApKzvWyDJyABCqt0RycbKDOD8nJAgFYaRjwhVDud-v2cBR5xf21C8TqRJjFvAcLuvTiOIZiHXe0dKZWtcJwFRI-1CgXs1xKCGVm-I_OW402YLGO4to06k/s320/uranus3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+
+    <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBg-10Q-LWGI_vdCzxVr-ylslbvynM2hb4Yn4Jbj1dKL5W2kN_o05Iwdbetpp5JIgJGHM-Ab43tmfcbXRkCOsT7_7BhnX9E528y0o6_KMbtvwO0RFXgDtBcXx9BXgSy75777tt9aq3yTxwOFxrYVlDsMxkRQnEV_aUBOrhv2S2enQHTPuSf53bVrAepPI/s320/uranus4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhegRwki9f3ng4IF6AkbJKBLDxTY8eHvcaIBUCPE4T9ertbXb_C6IVMSrrlREGNd_BhFBtbUhX4_DormNbcrxAGkTf-hS-Qw8Stwubo6ykMnUqpYnGkaGuN5GWGiTJslsl1UfRVHabH-diAaREWqaCo2TwiCQgPdSJL02IS6F8JVcgzNlilOdDoH90A7pc/s320/uranus5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD2PxVSwvs0sDt1n2Y0uKtywaKFryExBU3bxtZNtVLcYQTCQhTbdogTkP3aiQ1wC6L4QIjC9Jj7l2q1iuDXdstE5Ksg9lf1vcWnN5Y6DJZbTZswC2xKTyMEBHoKseSLBxctIq9wy9C4mzlDafvIPrhL_FGi5q7pG3dP3VEThuGHPRo1M1mj6imnuy-xWA/s320/uranus6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjXl2Z2sbPh7ySoYGokn0iPe6KTH-6pWn6lqEB31kWmahA9ug35LJQe3RpPRlbijFbVnstL1aeZHLMvM5j5M8MMGw4usv9589MH2i2Y9wmymB-1GOcxsvuaA4Y5Q0M4hdqdrQ_9exT5vhTBt2HjPrUWvorDUU_8O-T72FH6p69gBnIMw81fKAMclMH1bU4/s320/uranus7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVQg8H-Ikp6lP89y6jxQLp5axKOhZjYu_FFjFPEz3HQuh0k8j_fKu-t9WQ2xJ7D93fmem1lu-KZKfRjewK5P0U3RIosy7rn9CIrWgx728thKTmMJs6eqyJ6S9a43q15J93r_OgI8nsDLzyqdhFUonMSeyVwqGeuxFdj5a800yQngSD6MzdV3cZg-yO7Uw/s320/uranus8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgH3KnlMqG5Jgh2MKXCG8-BNDPh8KTix9RPEamAUordEJzO9qAHHZ-3oImLGXdHD8EWfXWEu-tOZG7i7Y3suwHJu607eggjJqrcTi-XzTwZvnIqBawAhNdg2VbYM6q221_bcJMDAfRc5M20yuwZNS4oYISppnXGmAIEMqh9kzkTdNSv4OD9w58HiBPuLa8/s320/uranus9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="युरेनस">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9qDfsKx8CB0W6fVkUyuW2JdNuRsSR7X5gwuL4Yl4w2pznaNddRr8w6rkC54i9YHGfzkMfnlRqqabaNn19ZeHU94yTQYAAHLEice4IjoWrGc3ZSSpqwa5SMtzpLO7Nn5d06PEqb-pC3sEwxVZpLQ5E73h0pWzsYB5M_wlP_u84qC8FFsCR1ePhyiP8PEA/s320/uranus10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+      <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHZi3WEZ-O7U7j6xHQ7CMCm7HcVmu1aQjo5BYvIqKdnX-h2jJBW_obRtH5jfjoKFzBCvkuoSu4NFDq8cUzDMLLM9GBdewPjQgON2C_2Yb5m0e3ihpi8YEYftFCZdXvOHwJfqw9i7ykOB2Mw7lY6oHw3qfVaoAnqQFyBzDkuaV15wJhJcIDeCl4ZhgeXdI/s320/neptune1.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+       <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkWjgQ2CTUcS4zmDittZFgBg2Uuuvirvmn5SKzrOSbMc46Cdbw1eCiOX2iaFJMBPaYfwsfv9HrYefAy5JDfiEpthyx8jLdortW0bqxUhza5CTuCBEwWWFd3KeES97kB2SzWfslNhI0W7Iuj4gU9qpDxnrCXBoN3pv6E8plMOam-Gxm7HPo_lvr9yq1N_Q/s320/neptune2.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+      <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUCVGGf8RJdM-wTf7uKOZlG8c7ntNJX_rzdJOvyrXR8ByL6uWgMbpckqVZuKa6ALm-zNMc44MUvexjhJZwA0ZjqiZUa0cSNRqaSWFcSeja03-4DCWO1jA4uZdJBxBl6oMvkCiViYkw9chJj7PUPgcztkHiS6hyphenhyphenmKuXzbfTI3rEBw745ZainvOj36xmZvo/s320/neptune3.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+
+    <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQHunIbI9RF-0gS574HCtRI6Ff9JwjvMWj1E6cLc691PyOPb1i7qe8ydF6skHesEnCq0msJC5H28t775UqSq1qXo3n22htQ_HB5dSfagubte0ssBYZkEUc18Ucvx71EgasxCBYYk79zZ7H5br0upqz5w45tBmuV0yzndEMh6KO-oHT4slnwN24TKHaBrg/s1600/neptune4.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+     <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgfDdEpRU_q0G7rIjtWUZyZoW_lzUv7dz9MOM5Eu15X98BcilBjmGw90Oz8kkmOmk9UjFEp2rR_l8lq1ZyrKUNteQHmuFlG5M-IB11gzFmtKwFJxb48SNetfmbxtFqaWknc5nbvBh6zqKnR-MMy8KWpiMxrmcv8f6WnGqLUPzt89lQ2HU7ML5rOMoMAvo/s320/neptune5.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+    <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfF22_Fq_oue8mVmIANCNQXvxRqm4aAjgXrSzgFchDCho18uSylLjfKzjlPRnkXd4iBbsD614ASUkDn5otSdEjQ4NSF6-kkScIXX1QW6QamLQRX2hOwxqFhdXRNe3vjUXt_m1SZfaIWlNAJwG2fcnIGTRkOvaivGi4IXWGwfq2SCATUpumKMevukCqnwY/s320/neptune6.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsFx0qpwIsHfP1y3NO0RFm4qQSghRM5IDKVBEcT-3YcG_AgmRLMhKRd-uWEnJM4BBVFFlyzjQivCgOGEqTwAqSDgYYcPTB5gMmJbzW9HmRJn-rHLdon5ZmI8SkstPJ5KXj5bZJBhxpKFySL_f2BcE46sJYdkB0I62mwyJUspy5tJQDHecbr7IOFU1zQa4/s320/neptune7.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5-IOf3hL0mJeDFR5H_b2d6Z3rOIT9XYuLF3s1ftDJLUnU9gtVLOXiX6jEdkdFPnznzrY0PUdFD_fXEfaETSrDADl1EGLzBrqz7ctUjoLzdZkqF9cit3-PAaIjDTQo2fyGq46baSQOAzzKtwngBhCclOrNX8fqcyR4GE4XvNpNQaUTE__r0A5hYccHisQ/s320/neptune8.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+   <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4a_9I0KwvZB3jqDAcadDGMh5ios5edjJ_DzGFXcQvk8gpOcxMfHVggvbt0rUh9IZpqH9Krc4Nfp6t-YU3tXQ54UHaG_RRScb7rNyXmXzk7m1O6aHvENc_cdDdStyCW5Cs5Ra1AONb6vSaRiR65gFz4IJKUCBzPJOO6k3nlyiJzmpetVaj3mvraIqDdyk/s320/neptune9.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+    <div class="item" data-id="नेपच्यून">
+         <div class="inner">
+           <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhu0FRV8DA_wrtHHfrgYf4D884BGUg0rdkUirhut7ko8kBJRtrzwBhjguGbVHRmQ8UAaZ3W25BKk30M8srbK0J5DuT7dB6nmDJn7tW6sv2UmpCB2LpbMSUOP2CNKY6JzYqv49jxZ1EkngbiPl15VEUo63XDX1N7LRFmejSr4LpnIM-p8AO0KNO-O8_435s/s320/neptune10.jpg" width="350" height="350">
+         </div>
+       </div>
+
+
+
+       
+     </div>
+   </div>
+  </div>
+
+ </section>
+
+
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col">
+        <h4>द प्लॅनेटरी सिस्टीम</h4>
+        <ul>
+          <li><a href="home mar.html">मुख्य पान</a></li>
+          <li><a href="about mar.html">सौर यंत्रणा विषयी</a></li>
+          <li><a href="planet mar.html">ग्रह</a></li>
+          <li><a href="gallery mar.html">गॅलरी</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ग्रह</h4>
+        <ul>
+          <li><a href="sun mar.html">सुर्य</a></li>
+          <li><a href="mercury mar.html">बुध</a></li>
+          <li><a href="venus mar.html">शुक्र</a></li>
+          <li><a href="earth mar.html">पृथ्वी</a></li>
+          <li><a href="mars mar.html">मंगळ</a></li>
+          <li><a href="jupiter mar.html">गुरु/बृहस्पति</a></li>
+          <li><a href="saturn mar.html">शनि</a></li>
+          <li><a href="uranus mar.html">युरेनस</a></li>
+          <li><a href="neptune mar.html">नेपच्यून</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>अधिक</h4>
+        <ul>
+          <li><a href="blog mar.html">ब्लॉग</a></li>
+          <li><a href="login mar.html">प्रश्नमंजुषा</a></li>
+          <li><a href="bookreview mar.html">पुस्तकाचा आढावा</a></li>
+          <li><a href="contact mar.html">संपर्क</a></li>
+          <li><a href="feedback mar.html">अभिप्राय</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+<script>
+function myFunction() {
+ var x = document.getElementById("myTopnav");
+ if (x.className === "topnav") {
+   x.className += " responsive";
+ } else {
+   x.className = "topnav";
+ }
+}
+</script>
+
+<script>
+const filterButtons = document.querySelector("#filter-btns").children;
+const items = document.querySelector(".portfolio-gallery").children;
+
+for (let i = 0; i < filterButtons.length; i++) {
+  filterButtons[i].addEventListener("click", function () {
+   for (let j = 0; j < filterButtons.length; j++) {
+     filterButtons[j].classList.remove("active")
+   }
+   this.classList.add("active");
+   const target = this.getAttribute("data-target")
+
+   for (let k = 0; k < items.length; k++) {
+     items[k].style.display = "none";
+     if (target == items[k].getAttribute("data-id")) {
+       items[k].style.display = "block";
+     }
+     if (target == "all") {
+       items[k].style.display = "block";
+     }
+   }
+  })
+}
+</script>
+</body>
+</html>    
+
+      
+
+   
+ 
+  
+
+
+
+
+    
+

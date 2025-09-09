@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Home</title>
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+
+ <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="imgsliderstyle.css">
+ <script src="imgsliderscript.js" defer></script>
+ <style>
+ body {
+  margin: 0;
+  background-color: #01010B;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+ .topnav {
+  overflow: hidden;
+  background-color: #E7F2FF; 
+  
+ }
+
+ .topnav a {
+  float: left;
+  display: block;
+  color: #000000;
+  text-align: center;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 18px;  
+ }
+
+ .topnav a:hover {
+  background-color: #e91e63;
+  color: white;
+ }
+
+ .topnav a.active {
+  background-color: #01010B;
+  color: white;
+ }
+
+  .topnav .icon {
+  display: none;
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+ }
+
+.top {
+ overflow: hidden;
+  background-color: #E7F2FF; 
+  padding: 12px 14px;
+}
+
+.top h1{
+ color: #01010B;
+ font-size: 36px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ position: absolute;
+ left: 100px;
+}
+
+#myVideo {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  top: 0px;
+  left: 0;
+  object-fit: cover;
+}
+
+.text h1{
+ color: #DFE1E1;
+ font-size: 50px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ justify-content: left;
+ position: relative;
+}
+.text img{
+ position: relative;
+}
+
+.txt p{
+ color: #DFE1E1;
+ font-size: 22px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+}
+
+.txt a{
+  color: #E7F2FF;
+  text-align: right;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 24px;
+  position: absolute;
+}
+
+</style>
+</head>
+<body>
+<div class="top">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW-OP3pjPuFKnH-OegQDqAZd8AAL-RjvJUCUJ4QWIA-oyGLMKX2De97SF6dhAMYVZsjHLVzGXp1X6G5SV4LeYFTufkVk-GzKp5x51gT_23AJd-d29Z_JkUeobkvN7Wkkv-ufmzm5_HsdBOvkay6T11t1_fHdtDGwFmSTfrvlz6oliSCIoVXCulgCA28qc/s320/logo.png" alt="logo" align="left" width="80" height="80" >
+
+ <h1>The Planetary System</h1>
+</div>
+<hr>
+<div class="topnav" id="myTopnav">
+ <a href="home.html" class="active">Home</a>
+ <a href="about.html">About</a>
+ <a href="planet.html">Planet</a>
+ <a href="gallery.html">Gallery</a>
+ <a href="blog.html">Blog</a>
+ <a href="login.html">Quiz</a>
+ <a href="bookreview.html">Book Review</a>
+ <a href="contact.html">Contact</a>
+ <a href="feedback.html">Feedback</a>
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+   <i class="fa fa-bars"></i>
+ </a>
+
+</div>
+
+<video autoplay muted loop id="myVideo">
+  <source src="mysolar.mp4" type="video/mp4">
+</video>
+
+<br/><br/><br/><br/>
+
+
+<div class="text" >
+  <h1 >About -</h1>
+<div style="padding: 16px 18px;">
+<section style="padding: 0 18px;">
+ <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC0Wxn2i4h4ekfq7HxUVBPs643dkjYcnWe_DewvLTPsatEiYixLlIVZ_INHzEUGL_O9BScko58xR93ne1O7hyphenhyphenmPwydN63Dg02dwoWU04IP2y301S9f6FdepuRvJS5lY2hhLZ03WCPqTNq441nBF8OwWnPbfU4dmm1zmZW_k5sCWISsBLpKTla_NhsqiIY/s320/solar6.jpg" width="300" height="200" align="left" style="border: 1px solid white;">
+</section>
+</div>
+<div class="txt" >
+  <section >
+<p align="left" >The solar system is a vast collection of celestial objects that are gravitationally bound to the Sun. It consists of the Sun itself, eight planets, their moons, dwarf planets, asteroids, comets, and other smaller objects...</p><br/>
+ <a href="about.html" align="right" style="right: 20px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Planet -</h1>
+
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-YnPxC7oGreprFR2k4IYW5APv_9RIQJDYCpEnX1K49oOGsjuM3LUolVrHYvcYDW6MIiARDbbBW3LcYRnK83sGlmvIncHlR1h2O8VNJ7Hd6qL_5ZDo_tveRl3XxCSi36h2jB1oLIMirGKYAXGpkPiv0X1EbDQGKgC-JXldC60VBdz2dcZm-Rlcw00HgK8/s320/1.jpg" width="250" height="300" style="left: 500px;"><br/><br/><br/>
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4sLcfFh6V1Fj2tAM8B9fZ8w_V1I5ZZvOxBWFugwkZg0a-nAEzR-KlrdgAcWBfBKqNWJ6Smwa6llNMNSdt2ZR3rQprIoSZlHng2-LtkNmbX6GxB0A8QGZrFJI5W5PeJbsJrRGPlI4Hx2ByfZC-XVipE2rM6mtHudFqkpunSzq5avV4fLAvZpNF17lviZU/s320/2.jpg" width="250" height="300" style="left: 50px;">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayddF3v69jGMAuiZSD7KQyWuamBkb4lLA0RyAR26MTKjW7_mohj5pHG9b4YIqfEfxvEde2IYDTu1NVXSxsG3NDxP6HNJYcKHansro9CQJwst28h5qyxSBGsznnH7faB-htOFRgJ0jEdvWrOiNAzYS6VoUH0Ek8B_1P2sSDjFpPJXC45Iyo-fqR00vAJ8/w285-h320/3.jpg" width="250" height="300" style="left: 100px;">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNQMRX1WefLEuCCwJP42YMUWpdzRX6C2w8Xuc0e2H6lPZnAJ0VpZEWGGOWEGmHmejrTf6kle7rIOsrFYO0c-5b1PrXvtP9F-RuVqdjSLLneCEWB1CFGI_6M81QKzkBMeBNOcEVbJqb_ztUauU9sGngs51pZle81PLqEqVnxpCwkfFEiV0i6oKaMCx-Gyg/s320/4.jpg" width="250" height="300" style="left: 150px;">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0bkf12J2MKbX94sNoF5xDzTrTQLgnp3IGynJL3GnxKf6O_YGV2tuuaJgzRAxg2c5yPswSRxZjXR6RtKQFk94D4D2xYz76ir_Wa2S2OjgkdQu1t50hE8Ynaboe3jcc7uL8rlK8EaDhscWb3_EivVZ3FM1x2LCK27yg6bmnW67nFKOhRfTfywGEyhizI4I/s320/5.jpg" width="250" height="300" style="left: 200px;"><br/><br/><br/>	
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqFzzKpTK0g-UY6mi5LiNWj032DqWQ9En6JvktOpnHEf6zyo0Mng1w79J0cbyL2FXHVK5suWZfMIY2eU4BPk9mkd9ycp-7WXOOpn1lEfU3soj-o-9_CceFDEBqD4ZQ886sMBItB5BhRsTwaPu8YKuxvlHXD7u48IKOnhbVF_7CelH15B3Kfe930yGSrYk/s320/6.jpg" width="250" height="300" style="left: 50px;">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBMZLXeQ-aI8MgKz54ckZu3NSWoVhyTFIAZCamf8e0Btzm7uR01BwK8ul0aBvML5AQinGZGW0KeBEtvh83vDYm3TRCmqEwmtjvyB6Soo1Qe8J0a6lXinEw2Yiy0j_IsveWNKU5k_eSIrWD5O6vQFAVL-CGfdcGqkBT4ge02QJMArbWqvJlfzXBXDphlxY/s320/7.jpg" width="250" height="300" style="left: 100px;">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoCHec5CcELkxEjiEBfWBbjo5elAnZFVF9t3hq5eWD95wtevGny3KpzrLyRtM_GDTcPSK9ahomk_HRBvNvhgEYuF3rS13p47OntDgo68r4H1xBe5aGTNS1ztKpmOzt3XlAdX30AlcRUdaK1iBDlIMhRqVTT8UwFGamBw2_vms1oEM7OqgrszSUkd67pAo/s320/8.jpg" width="250" height="300" style="left: 150px;">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXHnA71yvDenMs6Y7svXSBcGZ7Y0c-ufMNEUdkEG9Rqdd-BophwhRxy2cPCkKf796Hal2SpxRhyphenhyphen_50I0YsemBG8kISjq-J8tUVOBi7r8539M4c2ztHDSaZUnqvCdOXis6S-CEx1avETamhKNHnYmca8fEDA7GjIUS-7fTSAk_Nwn5YOxq7pD2b8sHrtA/s320/9.jpg" width="250" height="300" style="left: 200px;">
+<br/><br/><br/><br/>
+<div class="txt">
+  <section>
+ <a href="planet.html" align="right"  style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Gallery -</h1>
+</div>
+<div>
+ <section class="wrapper"  >
+  <i class="fa-solid fa-arrow-left button" id="prev"></i>
+  <div class="image-container">
+   <div class="carousel">
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjama_R72Tq_7V3IIY9c0MT5Xu7fMjVuX0aIq8tn70c8kF8A163Jx6PpR0A6B5e6ttt-txHVqPbTuKzkRVOWMHKt-kBuYgtHGRO_KcXZqvl_amYyLiUS-PSGYBsi54HOpxW5aWAZfySG8VWnqqR9UEQkmv2M-0OKlIJta5yQR-Mdd1P6GeXkWCg4Gr9hbw/s320/solar1.jpg" alt="" />
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglj-uksugf1wpJD-OmEzihouXaxrD-A-8YMFKWQI7CJ-Q8nOtKuvPzuv9zGn04w9PUr5NAC2S8m-PS0cUTD-u7X1_e-5K1y425nSjq8_X5mmfnvpJrPLV5I3JTkLhfSZsJaJGdsBGjaDEmKKIjkvPv5_8JfWfkR58UVXKJKFBNNMO4HDEFDvipAWZ07bg/s320/solar3.jpg" alt="" />
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiACQcvOHspkWlpG2WXjFEwDXK6AWcLUNhajk3hjb-BBUX3etHEboKn6Tl2d5sxt56QU8cPzWmnYRpO6xucYY0UlB8IdhbUsu2-N2XR-wdbfat4XmSTTzRlXJoQO9kR8ScFe4qwziI_Ccb-ZsXtWVwCWeRwKJC0o-sZMFgZp2CxOjeHtiXJkkJm1bETQbI/s320/solar4.jpg" alt="" />
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhC0Wxn2i4h4ekfq7HxUVBPs643dkjYcnWe_DewvLTPsatEiYixLlIVZ_INHzEUGL_O9BScko58xR93ne1O7hyphenhyphenmPwydN63Dg02dwoWU04IP2y301S9f6FdepuRvJS5lY2hhLZ03WCPqTNq441nBF8OwWnPbfU4dmm1zmZW_k5sCWISsBLpKTla_NhsqiIY/s320/solar6.jpg" alt="" />
+   </div>
+   <i class="fa-solid fa-arrow-right button" id="next"></i>
+  </div>
+ </section>
+</div><br/>
+<div class="txt">
+  <section>
+ <a href="gallery.html" align="right" style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Blog -</h1>
+<div class="txt">
+  <section>
+<p >Explore thought-provoking narratives, engaginganecdotes, and stay up-to-date with the latest astronomical discoveries.Whether you're a casual reader or a dedicated space enthusiast, our blog provides a captivating blend of science and storytelling, inviting you to discover the richness and complexity of our solar system in every post. Join us in this intellectual odyssey where the universe unfolds through the art of words!...</p><br/>
+ <a href="blog.html" align="right" style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Quiz -</h1>
+<div class="txt">
+  <section>
+<p >Ready for a challenge? Test your cosmic knowledge with our interactive quizzes, where you can discover just how well you know the planets that dance around our sun. Join us in this immersive experience that blends education with fun, inviting you to become a planetary expert while exploring the mysteries of our extraordinary solar system. Let the exploration begin!...</p><br/>
+ <a href="quiz.html" align="right" style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Book Review -</h1>
+<div class="txt">
+  <section>
+<p >Uncover captivating summaries that provide a glimpse into the narratives, facts, and wonders woven into the pages of these celestial tones. Delve into the vast universe of celestial literature with our "Learn More" section in the Book Review page. Explore a curated collection of books dedicated to each planet in our solar system, each offering a unique perspective and insightful exploration....</p><br/>
+ <a href="bookreview.html" align="right" style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Contact -</h1>
+<div class="txt">
+  <section>
+<p >Stay in the cosmic loop by signing up for newsletters, joining discussions, or reaching out to our passionate team. Your inquiries are not only welcomed but encouraged as we strive to foster a space for shared curiosity and knowledge. Join us on this collaborative journey, where your connection with our community enriches the collective exploration of the mysteries beyond our atmosphere. Let's embark on this cosmic adventure together!....</p><br/>
+ <a href="contact.html" align="right" style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+<br/><br/><br/><br/>
+
+<div class="text" >
+  <h1 >Feedback -</h1>
+<div class="txt">
+  <section>
+<p >Share your thoughts, suggestions, and experiences to actively participate in our ongoing journey of improvement. Your insights are not just valuable; they're crucial in refining our content, features, and overall user experience. Join us in this interactive exchange, where your input elevates the quality and relevance of our content. Let's continue this cosmic voyage together, driven by the invaluable feedback from our passionate community. Your cosmic insights matter – share them with us!....</p><br/>
+ <a href="feedback.html" align="right" style="right: 50px;">Learn more <span>&#8594;</span></a>
+</section>
+</div>
+</div>
+
+
+<br/><br/><br/><br/>
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col">
+        <h4>The Planetary System</h4>
+        <ul>
+          <li><a href="home.html">home</a></li>
+          <li><a href="about.html">about</a></li>
+          <li><a href="planet.html">planet</a></li>
+          <li><a href="gallery.html">gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>planet</h4>
+        <ul>
+          <li><a href="sun.html">sun</a></li>
+          <li><a href="mercury.html">mercury</a></li>
+          <li><a href="venus.html">venus</a></li>
+          <li><a href="earth.html">earth</a></li>
+          <li><a href="mars.html">mars</a></li>
+          <li><a href="jupiter.html">jupiter</a></li>
+          <li><a href="saturn.html">saturn</a></li>
+          <li><a href="uranus.html">uranus</a></li>
+          <li><a href="neptune.html">neptune</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>more</h4>
+        <ul>
+          <li><a href="blog.html">blog</a></li>
+          <li><a href="login.html">quiz</a></li>
+          <li><a href="bookreview.html">book review</a></li>
+          <li><a href="contact.html">contact</a></li>
+          <li><a href="feedback.html">feedback</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+function myFunction() {
+ var x = document.getElementById("myTopnav");
+ if (x.className === "topnav") {
+   x.className += " responsive";
+ } else {
+   x.className = "topnav";
+ }
+}
+</script>
+</body>
+</html>

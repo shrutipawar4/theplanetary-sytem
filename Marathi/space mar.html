@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="mar">
+<head>
+ <title>स्पेस! </title> 
+
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta http-equiv="content-type" content="text/html; charset=UTF-8" />  
+ <meta http-equiv="content-language" content="en-MR" />
+
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css" />
+ <link rel="stylesheet" href= "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" /> 
+
+ <link rel="stylesheet" href="style.css" >
+  <link rel="stylesheet" href="reviewstyle.css" >
+
+ <style>
+ body {
+  margin: 0;
+  background-color: #01010B;
+  font-family: Arial, Helvetica, sans-serif;
+ }
+
+
+ .topnav {
+  overflow: hidden;
+  background-color: #E7F2FF; 
+  
+ }
+
+ .topnav a {
+  float: left;
+  display: block;
+  color: #000000;
+  text-align: center;
+  padding: 16px 18px;
+  text-decoration: none;
+  font-size: 18px;  
+ }
+
+ .topnav a:hover {
+  background-color: #e91e63;
+  color: white;
+ }
+
+ .topnav a.active {
+  background-color: #01010B;
+  color: white;
+ }
+
+  .topnav .icon {
+  display: none;
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+ }
+
+ @media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+ }
+
+.top {
+ overflow: hidden;
+  background-color: #E7F2FF; 
+  padding: 12px 14px;
+}
+
+.top h1{
+ color: #01010B;
+ font-size: 36px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ position: absolute;
+ left: 100px;
+}
+
+
+
+.text h1{
+ color: #DFE1E1;
+ font-size: 50px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+ padding: 16px 18px;
+ justify-content: left;
+  position: absolute;
+
+}
+
+
+.text h4{
+ color: #DFE1E1;
+ font-size: 24px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+  padding: 100px 28px;
+ justify-content: left;
+ position: absolute; 
+}
+
+
+.txt h2{
+ color: #9DDEFF;
+ font-size: 32px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+}
+
+.txt p{
+ color: #DFE1E1;
+ font-size: 22px;
+ font-family: Inter;
+ font-weight: 400;
+ word-wrap: break-word;
+}
+
+
+.rating-box {
+  position: absolute;
+  
+  border-radius: 25px;
+  top: 320px;
+  left: 30px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+}
+
+.rating-box .stars {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.stars i {
+  color: #e6e6e6;
+  font-size: 30px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.stars i.active {
+  color: #ff9c1a;
+}
+
+
+button { 
+  background-color: transparent; 
+  border: none; 
+  top: 380px;
+  left: 30px;
+  position: absolute;
+} 
+
+.fa-heart { 
+ font-size: 50px; 
+
+} 
+
+.blank { 
+  color: #DFE1E1; 
+} 
+
+.red { 
+  color: red; 
+} 
+
+ 
+</style>
+</head>
+<body>
+<div class="top">
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW-OP3pjPuFKnH-OegQDqAZd8AAL-RjvJUCUJ4QWIA-oyGLMKX2De97SF6dhAMYVZsjHLVzGXp1X6G5SV4LeYFTufkVk-GzKp5x51gT_23AJd-d29Z_JkUeobkvN7Wkkv-ufmzm5_HsdBOvkay6T11t1_fHdtDGwFmSTfrvlz6oliSCIoVXCulgCA28qc/s320/logo.png" alt="logo" align="left" width="80" height="80" >
+<h1>द प्लॅनेटरी सिस्टीम</h1>
+</div>
+<hr>
+<div class="topnav" id="myTopnav">
+ <a href="home mar.html">मुख्य पान</a>
+ <a href="about mar.html">सौर यंत्रणा विषयी</a>
+ <a href="planet mar.html">ग्रह</a>
+ <a href="gallery mar.html">गॅलरी </a>
+ <a href="blog mar.html">ब्लॉग </a>
+ <a href="login mar.html">प्रश्नमंजुषा </a>
+ <a href="bookreview mar.html" class="active">पुस्तकाचा आढावा</a>
+ <a href="contact mar.html">संपर्क</a>
+ <a href="feedback mar.html">अभिप्राय</a>
+<a href="javascript:void(0);" class="icon" onclick="myFunction()">
+   <i class="fa fa-bars"></i>
+ </a>
+
+</div>
+
+<div class="text" >
+  <h1 >स्पेस! </h1>
+  <h4>बाय - माय ली श्ये, 2013</h4>
+   <div class="rating-box">
+      <div class="stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+    </div>
+
+ <button id="like"> 
+  <i id="icon" class="fa-regular fa-heart blank"></i> 
+ </button> 
+
+
+  <p align="right" style="padding: 40px;" ><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeFTIREjKoIJr3FfWq319M5lUlGUd5qkqqFXgv8FAu3Ok70q-XxwBvZz-A5ufqJEdThrWwsAQYnRT2CUXDGpdeSYGk7mSx5oisqw7lKB2_gNW4SPwH8KK0Sr45H2HUTWsZjUF96xD7-H1OIAUZpwaTF-PMMDgMMs8fAsC9VNvmGld41tvVSjpfyoDArLQ/s320/SpaceOuterSpaceExplorationPictureBook.jpg" width="200" height="250" style="border: 1px white solid;"></p>
+</div>
+
+
+<div class="txt" style="padding: 30px ;">
+ <h2>सारांश -</h2>
+ <br/>
+ <p>मुलांसाठी एक बाह्य-अंतराळातील चित्र पुस्तक! मुलांना बाह्य अवकाशाबद्दल नैसर्गिक कुतूहल असते. तारे कसे जन्मतात, धूमकेतू कोठून येतात आणि अंतराळवीर मूनवॉकसाठी कसे प्रशिक्षण देतात हे शोधण्यासाठी हे पुस्तक मुलांना अंतराळाच्या प्रवासात घेऊन जाते. बाल-अनुकूल भाषेत, हे पुस्तक नेमबाजी करणारा तारा खरोखरच तारा का नाही आणि प्लूटो हा ग्रह का नाही हे स्पष्ट करते. तरुण वाचक जीवंत छायाचित्रे आणि ते राहत असलेल्या सूर्यमालेबद्दलची साधी, पण अचूक माहिती घेतील. त्यांना लघुग्रह, उल्का आणि धूमकेतू यांच्यातील फरक समजेल, जो प्रौढांसाठी अनेकदा गोंधळात टाकणारा असतो. हे पुस्तक लहान मुलांसाठी आणि मोठ्या मुलांसाठी मोठ्याने वाचण्यासाठी योग्य आहे जे स्वतः वाचू शकतात. तरुण वाचक आपल्या सूर्यमालेची अनेक वैशिष्ट्ये पाहून आश्चर्यचकित होतील, ज्यात आठ ग्रह, एक लघुग्रह बेल्ट आणि बर्फाळ वस्तूंचा क्विपर बेल्ट समाविष्ट आहे. वाचक निकोलस कोपर्निकस सारख्या प्रसिद्ध खगोलशास्त्रज्ञांना आणि नील आर्मस्ट्राँग सारख्या अंतराळवीरांना भेटतील. ते पृथ्वीच्या ग्रहाच्या विशेष गुणांबद्दल आणि आपल्याला आपल्या संसाधनांचा सुज्ञपणे वापर का करण्याची आवश्यकता आहे याबद्दल शिकतील.
+
+</p>
+</div>
+
+<div id="allcomments">
+        <h3>काॅमेंट्स</h3>
+        <!-- We will show past comments in the list below-->
+        <ul id="pastcomments"></ul>
+        <!-- This is the form for entering a new comment -->
+        <form id="newcomment">
+            <label for="tbName">नाव </label>
+            <br>
+            <input id="tbName" type="text" maxlength="20" required>
+            <br>
+            <label for="txComment">तुमची काॅमेंट</label>
+            <br>
+            <textarea id="txComment" maxlength="4096" required style="width:96%"></textarea>
+            <br>
+            <input type="submit" id="btnSubmitComment" value="सबमिट काॅमेंट">
+        </form>
+    </div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col">
+        <h4>द प्लॅनेटरी सिस्टीम</h4>
+        <ul>
+          <li><a href="home mar.html">मुख्य पान</a></li>
+          <li><a href="about mar.html">सौर यंत्रणा विषयी</a></li>
+          <li><a href="planet mar.html">ग्रह</a></li>
+          <li><a href="gallery mar.html">गॅलरी</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>ग्रह</h4>
+        <ul>
+          <li><a href="sun mar.html">सुर्य</a></li>
+          <li><a href="mercury mar.html">बुध</a></li>
+          <li><a href="venus mar.html">शुक्र</a></li>
+          <li><a href="earth mar.html">पृथ्वी</a></li>
+          <li><a href="mars mar.html">मंगळ</a></li>
+          <li><a href="jupiter mar.html">गुरु/बृहस्पति</a></li>
+          <li><a href="saturn mar.html">शनि</a></li>
+          <li><a href="uranus mar.html">युरेनस</a></li>
+          <li><a href="neptune mar.html">नेपच्यून</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>अधिक</h4>
+        <ul>
+          <li><a href="blog mar.html">ब्लॉग</a></li>
+          <li><a href="login mar.html">प्रश्नमंजुषा</a></li>
+          <li><a href="bookreview mar.html">पुस्तकाचा आढावा</a></li>
+          <li><a href="contact mar.html">संपर्क</a></li>
+          <li><a href="feedback mar.html">अभिप्राय</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://www.gstatic.com/firebasejs/4.3.0/firebase.js"></script>
+  <script src="reviewscript.js"></script>
+
+<script>
+// Select all elements with the "i" tag and store them in a NodeList called "stars"
+const stars = document.querySelectorAll(".stars i");
+
+// Loop through the "stars" NodeList
+stars.forEach((star, index1) => {
+  // Add an event listener that runs a function when the "click" event is triggered
+  star.addEventListener("click", () => {
+    // Loop through the "stars" NodeList Again
+    stars.forEach((star, index2) => {
+      // Add the "active" class to the clicked star and any stars with a lower index
+      // and remove the "active" class from any stars with a higher index
+      index1 >= index2 ? star.classList.add("active") : star.classList.remove("active");
+    });
+  });
+});
+</script>
+
+
+
+<script>
+function myFunction() {
+ var x = document.getElementById("myTopnav");
+ if (x.className === "topnav") {
+   x.className += " responsive";
+ } else {
+   x.className = "topnav";
+ }
+}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+<script>
+$(document).ready(function () { 
+			$("#like").on("click", function () { 
+				$("#icon").toggleClass("red"); 
+				$("#icon").toggleClass("fa-solid"); 
+			}); 
+		});
+
+</script>
+
+</body>
+</html>
